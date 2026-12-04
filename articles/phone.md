@@ -14,6 +14,12 @@ tags: ["LINE","電話番号","SMS認証","SIM","eSIM"]
 
 この記事は、日本で個人向けのLINEアカウントを新しく作る人向けです。2026年12月4日にLINEヘルプセンターの案内を確認しました。個別の回線で登録できるかを実機で検証した記事ではありません。
 
+<figure class="my-8 overflow-hidden border border-gray-200 bg-brand-white">
+  <img src="../images/line-phone-number-sim.webp" width="1440" height="756" alt="携帯電話会社のSIMでLINEを認証でき、仮想電話番号では認証できないことを示すイラスト" loading="lazy" decoding="async" class="block h-auto w-full">
+  <figcaption class="border-t border-gray-200 px-4 py-3 text-sm text-gray-600">LINEの登録に使うのは、携帯電話会社が発行した番号。050番号や仮想番号は対象外です。</figcaption>
+</figure>
+
+
 ## LINEの新規登録に使える番号・使えない番号
 
 | 電話番号・回線 | LINEの新規登録 |
