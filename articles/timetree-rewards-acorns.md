@@ -60,4 +60,4 @@ tags: ["TimeTree","どんぐり","レシート","ポイント交換","ポイ活"
 
 **結論：TimeTreeを普段から開くなら、まず1週間だけ、いつものレシートで試す。** 欲しい交換先が見つからない、または交換に届くペースでないなら、わざわざレシートのために買い物やアプリを増やす必要はありません。
 
-出典：[TimeTree公式：TimeTreeリワード提供開始のお知らせ（2026年12月1日）](https://timetreeapp.com/intl/ja/newsroom/2026-12-01/timetree-reward-release)。2026年12月4日に公開資料を確認。表とペースの目安は編集部の試算で、実機での投稿・交換テストは行っていません。
+出典：[TimeTree公式：TimeTreeリワード提供開始のお知らせ（2026年12月1日）](https://timetreeapp.com/intl/ja/newsroom/2026-12-01/timetree-reward-release)
