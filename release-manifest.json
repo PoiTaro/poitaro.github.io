@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T14:28:27.644Z",
+  "generatedAt": "2026-12-04T14:42:52.086Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
   "payloadFileCount": 352,
-  "totalBytes": 124735120,
+  "totalBytes": 124734960,
   "files": [
     {
       "path": ".nojekyll",
@@ -615,8 +615,8 @@
     },
     {
       "path": "articles_html/timetree-rewards-acorns.html",
-      "bytes": 58624,
-      "sha256": "bea6012860589747ec11610173b90d5235cc0b87e4c99c6ef0864f7c424204cb"
+      "bytes": 58464,
+      "sha256": "90bca2d87ccde2cfe8d24b010d5602dc2c0e3702ec3197bd6468776e564d9f2e"
     },
     {
       "path": "articles_html/toho.html",
@@ -1086,7 +1086,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 26821,
-      "sha256": "e18ea232babb803c46ef6b982880a5a1d1e60123f0583753f76e39b04382598c"
+      "sha256": "1cda4419e823d9ccf102a5b79a5ad48961c59bd4a3422a1f342d1226f87a9080"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
