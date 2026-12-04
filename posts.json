@@ -49,6 +49,46 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "line-premium-block",
+    "url": "articles_html/line-premium-block.html",
+    "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
+    "date": "2026-12-05",
+    "datePublished": "2026-12-04T15:00:00.000Z",
+    "dateModified": "2026-12-04T15:13:08.996Z",
+    "dateModifiedLabel": "2026-12-04",
+    "category": "アプリ",
+    "categoryColor": "blue",
+    "image": "../thumbnails/line-premium-block.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/line-premium-block.png",
+    "ogImage": "https://poitaro.com/thumbnails/line-premium-block.png",
+    "description": "LINEプレミアムブロックで相手に通知は届く？通常のブロックとの違い、残るトーク履歴、LINEラボに設定が出ない理由と無料先行提供の条件を解説します。",
+    "tags": [
+      "LINE",
+      "プレミアムブロック",
+      "LINEラボ",
+      "LYPプレミアム"
+    ],
+    "toc": [
+      {
+        "text": "普通のブロックと何が違う？",
+        "id": "普通のブロックと何が違う"
+      },
+      {
+        "text": "通知は来なくても、気づかれることはある？",
+        "id": "通知は来なくても気づかれることはある"
+      },
+      {
+        "text": "iPhone・Androidで設定する方法",
+        "id": "iphoneandroidで設定する方法"
+      },
+      {
+        "text": "無料期間が終わったあとや、解除したときは？",
+        "id": "無料期間が終わったあとや解除したときは"
+      }
+    ],
+    "updatedAt": "2026-12-04T15:13:08.996Z"
+  },
+  {
     "slug": "timetree-rewards-acorns",
     "url": "articles_html/timetree-rewards-acorns.html",
     "title": "TimeTreeリワードはレシートだけで交換できる？どんぐり1,400個と180日の目安",

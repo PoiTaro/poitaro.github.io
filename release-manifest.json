@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T14:42:52.086Z",
+  "generatedAt": "2026-12-04T15:13:36.230Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 352,
-  "totalBytes": 124734960,
+  "payloadFileCount": 355,
+  "totalBytes": 124902755,
   "files": [
     {
       "path": ".nojekyll",
@@ -297,6 +297,11 @@
       "path": "articles_html/line_point_urawaza.html",
       "bytes": 66550,
       "sha256": "66412b4288ea6ec0334491eb83a86d5c127b7ef2593281cf7f8c93240ef7406c"
+    },
+    {
+      "path": "articles_html/line-premium-block.html",
+      "bytes": 57850,
+      "sha256": "60f23f35980701ff6e072d6819245993b14ccf95946518d2819cde7d80aea600"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -949,6 +954,11 @@
       "sha256": "a664bee17048ae878e1a2d42c5801c4afda5c2d0ef97a2968cdaea6e72a3160c"
     },
     {
+      "path": "images/line-premium-block.webp",
+      "bytes": 12714,
+      "sha256": "6d9a992ac483140eb1557b28100aafda89f3e12230a77118252aab13146b3e5c"
+    },
+    {
       "path": "images/moppy-2026-newlife_img1.png",
       "bytes": 1351605,
       "sha256": "56a59b55e0d9f79763d0e1286bc5c2ecbaa2f4beca4f2ddfe8d9cc2b145757f9"
@@ -1065,8 +1075,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 287652,
-      "sha256": "c75a93160fc301defca98dd9309c7d8617978885abc0975c545a1ea4a299aaad"
+      "bytes": 289306,
+      "sha256": "22240ab5c9d890182f195fc5a76844e16f21c3ac939602f529870914bfd16e3f"
     },
     {
       "path": "robots.txt",
@@ -1085,8 +1095,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 26821,
-      "sha256": "1cda4419e823d9ccf102a5b79a5ad48961c59bd4a3422a1f342d1226f87a9080"
+      "bytes": 27025,
+      "sha256": "16fe759fca6cd2c2b7dd9c86a4491738c6a9dbc1199baa0a7a8e0a8c116094aa"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1347,6 +1357,11 @@
       "path": "thumbnails/line_point_urawaza.png",
       "bytes": 131623,
       "sha256": "a177fb95c686a41e196070516c7819550865b8c533f4bf6294ef380243a7950c"
+    },
+    {
+      "path": "thumbnails/line-premium-block.png",
+      "bytes": 95373,
+      "sha256": "35f44371719b4661c9f7e101b436c319b237dacb59a9755854d1359f957a5f73"
     },
     {
       "path": "thumbnails/LINEPoint.png",
