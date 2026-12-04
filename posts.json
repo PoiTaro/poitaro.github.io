@@ -49,6 +49,47 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "timetree-rewards-acorns",
+    "url": "articles_html/timetree-rewards-acorns.html",
+    "title": "TimeTreeリワードはレシートだけで交換できる？どんぐり1,400個と180日の目安",
+    "date": "2026-12-04",
+    "datePublished": "2026-12-03T15:00:00.000Z",
+    "dateModified": "2026-12-04T14:26:49.151Z",
+    "dateModifiedLabel": "2026-12-04",
+    "category": "ポイ活",
+    "categoryColor": "#2F6FB3",
+    "image": "../thumbnails/timetree-rewards-acorns.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/timetree-rewards-acorns.png",
+    "ogImage": "https://poitaro.com/thumbnails/timetree-rewards-acorns.png",
+    "description": "2026年12月スタートのTimeTreeリワード。何でもレシートは1日1回、交換は1,400どんぐりから。獲得日ごとに180日で失効する前に、レシートだけで交換に届くか計算する方法を解説します。",
+    "tags": [
+      "TimeTree",
+      "どんぐり",
+      "レシート",
+      "ポイント交換",
+      "ポイ活"
+    ],
+    "toc": [
+      {
+        "text": "レシートで貯める方法は2種類",
+        "id": "レシートで貯める方法は2種類"
+      },
+      {
+        "text": "180日のうちに1,400個。1日何個なら届く？",
+        "id": "180日のうちに1400個1日何個なら届く"
+      },
+      {
+        "text": "交換は1,400個から。欲しいギフトがあるかは先に見る",
+        "id": "交換は1400個から欲しいギフトがあるかは先に見る"
+      },
+      {
+        "text": "TimeTreeリワードの始め方",
+        "id": "timetreeリワードの始め方"
+      }
+    ],
+    "updatedAt": "2026-12-04T14:26:49.151Z"
+  },
+  {
     "slug": "SHEINPayPay",
     "url": "articles_html/SHEINPayPay.html",
     "title": "SHEINの10点無料は本当？あと0.1円から何人招待？実際の画面で検証【2026年】",
