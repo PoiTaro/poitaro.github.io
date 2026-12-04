@@ -2,31 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poitaro.com/</loc>
-    <lastmod>2026-09-06T16:41:58.481Z</lastmod>
+    <lastmod>2026-12-04T14:15:28.771Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://poitaro.com/about.html</loc>
-    <lastmod>2026-09-06T16:41:58.484Z</lastmod>
+    <lastmod>2026-12-04T14:15:28.501Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://poitaro.com/contact.html</loc>
-    <lastmod>2026-09-06T16:27:46.303Z</lastmod>
+    <lastmod>2026-12-04T14:15:28.531Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://poitaro.com/shindan.html</loc>
-    <lastmod>2026-09-06T16:41:58.483Z</lastmod>
+    <lastmod>2026-12-04T14:15:28.776Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dokodemo-diga-free-tv.html</loc>
     <lastmod>2026-09-04T04:02:12.115Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/SHEINPayPay.html</loc>
+    <lastmod>2026-09-04T04:02:12.110Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/shein-smartphone-free-2026.html</loc>
+    <lastmod>2026-10-06T03:56:23.579Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/kauche-farm-vegetables-invite-2026.html</loc>
+    <lastmod>2026-10-06T03:56:23.577Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/gmobile-esim-how-to-use-2026.html</loc>
+    <lastmod>2026-10-06T03:56:23.575Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/sim-card-vs-esim-difference-travel-2026.html</loc>
+    <lastmod>2026-10-06T03:56:23.579Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/travel-esim-how-many-gb-2026.html</loc>
+    <lastmod>2026-10-06T03:56:23.580Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -213,12 +249,6 @@
   <url>
     <loc>https://poitaro.com/articles_html/moppy2026newlife.html</loc>
     <lastmod>2026-09-04T04:02:12.122Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://poitaro.com/articles_html/SHEINPayPay.html</loc>
-    <lastmod>2026-09-04T04:02:12.110Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -668,7 +698,7 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/phone.html</loc>
-    <lastmod>2026-09-04T04:02:12.123Z</lastmod>
+    <lastmod>2026-12-04T14:15:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
