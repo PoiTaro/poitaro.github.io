@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T14:18:24.269Z",
+  "generatedAt": "2026-12-04T14:22:13.196Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 348,
-  "totalBytes": 124518834,
+  "payloadFileCount": 349,
+  "totalBytes": 124555045,
   "files": [
     {
       "path": ".nojekyll",
@@ -465,8 +465,8 @@
     },
     {
       "path": "articles_html/phone.html",
-      "bytes": 56715,
-      "sha256": "2c597a1ba84aedbe84b69fbcb4195c5ea4ce7305c4146ea164b30095e845eac6"
+      "bytes": 57276,
+      "sha256": "7feff4d42b222b966174869378a4e5da0fd3d2ead3d6a233c427ae4a93c7ac4a"
     },
     {
       "path": "articles_html/Pitme.html",
@@ -939,6 +939,11 @@
       "sha256": "2b4224e6689a69fdb995c8f4102eecfb47c411e51226c00c57dbd378a610ec66"
     },
     {
+      "path": "images/line-phone-number-sim.webp",
+      "bytes": 35650,
+      "sha256": "a664bee17048ae878e1a2d42c5801c4afda5c2d0ef97a2968cdaea6e72a3160c"
+    },
+    {
       "path": "images/moppy-2026-newlife_img1.png",
       "bytes": 1351605,
       "sha256": "56a59b55e0d9f79763d0e1286bc5c2ecbaa2f4beca4f2ddfe8d9cc2b145757f9"
@@ -1071,7 +1076,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 26612,
-      "sha256": "49755e91997518f68428d0167efe4f838b3df8f066290dd063725809f4b471be"
+      "sha256": "3b535a957b0cc35ea1c1b33acf9fb9e129c47abae731232aa0cbc33e9049f799"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
