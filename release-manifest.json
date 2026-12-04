@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-10-06T03:56:49.708Z",
+  "generatedAt": "2026-12-04T14:18:24.269Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
   "payloadFileCount": 348,
-  "totalBytes": 124557505,
+  "totalBytes": 124518834,
   "files": [
     {
       "path": ".nojekyll",
@@ -465,8 +465,8 @@
     },
     {
       "path": "articles_html/phone.html",
-      "bytes": 66760,
-      "sha256": "42617cdaf014f7a85ac611598b119969ba6fb64dc4d34d61ff9c9d4e7f67fda5"
+      "bytes": 56715,
+      "sha256": "2c597a1ba84aedbe84b69fbcb4195c5ea4ce7305c4146ea164b30095e845eac6"
     },
     {
       "path": "articles_html/Pitme.html",
@@ -1050,8 +1050,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 286250,
-      "sha256": "b959c69be1dcf6c7a2317b3309184e497dc088c88494584431611246b9b26bc6"
+      "bytes": 285929,
+      "sha256": "027bbd08ae78a30341cbefa7d1834d35f0117b5e7beb44758383b89ac2c5bce8"
     },
     {
       "path": "robots.txt",
@@ -1071,7 +1071,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 26612,
-      "sha256": "be5c3a3c2a291ea41fd7da44f900e383fdd7fb0f8ac0ab6b2a86a2ecee20ca5e"
+      "sha256": "49755e91997518f68428d0167efe4f838b3df8f066290dd063725809f4b471be"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1510,8 +1510,8 @@
     },
     {
       "path": "thumbnails/phone.png",
-      "bytes": 109472,
-      "sha256": "2a168e09e4145d091e87118f20a50dde6b56668d29fc247f6a47af33f3646738"
+      "bytes": 81167,
+      "sha256": "f48a67084512d1ac87259b0eca0e39eaeb3084c1c0189994b771329d51d91f3e"
     },
     {
       "path": "thumbnails/Pitme.png",
