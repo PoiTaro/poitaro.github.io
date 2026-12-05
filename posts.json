@@ -49,13 +49,87 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "direx-payment-methods",
+    "url": "articles_html/direx-payment-methods.html",
+    "title": "ダイレックスでPayPay・楽天ペイは使える？支払い方法をレジに並ぶ前に確認",
+    "date": "2026-12-05",
+    "datePublished": "2026-12-04T15:00:00.000Z",
+    "dateModified": "2026-12-05T01:29:10.590Z",
+    "dateModifiedLabel": "2026-12-05",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/direx-payment-methods.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/direx-payment-methods.png",
+    "ogImage": "https://poitaro.com/thumbnails/direx-payment-methods.png",
+    "description": "ダイレックスでPayPay・楽天ペイ・楽天Edyは使える？公式店舗ページから、行く店で使える支払い方法の見分け方を紹介します。",
+    "tags": [
+      "ダイレックス",
+      "PayPay",
+      "楽天ペイ",
+      "楽天Edy",
+      "支払い方法"
+    ],
+    "toc": [
+      {
+        "text": "「全店でキャッシュレス対応」と「自分のアプリが使える」は別",
+        "id": "全店でキャッシュレス対応と自分のアプリが使えるは別"
+      },
+      {
+        "text": "行く店の支払い方法をスマホで確認する",
+        "id": "行く店の支払い方法をスマホで確認する"
+      },
+      {
+        "text": "ポイントカードも出したいときは？",
+        "id": "ポイントカードも出したいときは"
+      }
+    ],
+    "updatedAt": "2026-12-05T01:29:10.590Z"
+  },
+  {
+    "slug": "iphone-game-controller-not-working",
+    "url": "articles_html/iphone-game-controller-not-working.html",
+    "title": "iPhoneでゲームコントローラーがつながらない・反応しないときの直し方",
+    "date": "2026-12-05",
+    "datePublished": "2026-12-04T15:00:00.000Z",
+    "dateModified": "2026-12-05T01:29:10.595Z",
+    "dateModifiedLabel": "2026-12-05",
+    "category": "ゲーム",
+    "categoryColor": "purple",
+    "image": "../thumbnails/iphone-game-controller-not-working.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/iphone-game-controller-not-working.png",
+    "ogImage": "https://poitaro.com/thumbnails/iphone-game-controller-not-working.png",
+    "description": "iPhoneのBluetoothにゲームコントローラーが出ない場合と、接続済みなのにゲームで反応しない場合を分けて、確認する順番を紹介します。",
+    "tags": [
+      "iPhone",
+      "コントローラー",
+      "Bluetooth",
+      "DualSense",
+      "Xbox"
+    ],
+    "toc": [
+      {
+        "text": "Bluetoothに名前が出ない",
+        "id": "bluetoothに名前が出ない"
+      },
+      {
+        "text": "「接続済み」なのにゲームでボタンが効かない",
+        "id": "接続済みなのにゲームでボタンが効かない"
+      },
+      {
+        "text": "有線でつなぐならケーブルも確認",
+        "id": "有線でつなぐならケーブルも確認"
+      }
+    ],
+    "updatedAt": "2026-12-05T01:29:10.595Z"
+  },
+  {
     "slug": "line-premium-block",
     "url": "articles_html/line-premium-block.html",
     "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-04T15:13:08.996Z",
-    "dateModifiedLabel": "2026-12-04",
+    "dateModified": "2026-12-05T01:29:10.595Z",
+    "dateModifiedLabel": "2026-12-05",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-premium-block.png",
@@ -86,7 +160,43 @@
         "id": "無料期間が終わったあとや解除したときは"
       }
     ],
-    "updatedAt": "2026-12-04T15:13:08.996Z"
+    "updatedAt": "2026-12-05T01:29:10.595Z"
+  },
+  {
+    "slug": "line-scheduled-message-lab-end",
+    "url": "articles_html/line-scheduled-message-lab-end.html",
+    "title": "LINEの予約送信、12月9日の無料提供終了でどうなる？設定済みの予約と取消方法",
+    "date": "2026-12-05",
+    "datePublished": "2026-12-04T15:00:00.000Z",
+    "dateModified": "2026-12-05T01:29:10.595Z",
+    "dateModifiedLabel": "2026-12-05",
+    "category": "アプリ",
+    "categoryColor": "blue",
+    "image": "../thumbnails/line-scheduled-message-lab-end.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/line-scheduled-message-lab-end.png",
+    "ogImage": "https://poitaro.com/thumbnails/line-scheduled-message-lab-end.png",
+    "description": "LINEラボのメッセージ予約は2026年12月9日で無料先行提供終了。未送信の予約がどうなるか、送信前の内容・日時の変更や取消方法を解説します。",
+    "tags": [
+      "LINE",
+      "予約送信",
+      "LINEラボ",
+      "LYPプレミアム"
+    ],
+    "toc": [
+      {
+        "text": "予約済みなら、まずここを見る",
+        "id": "予約済みならまずここを見る"
+      },
+      {
+        "text": "送信日時を変える・予約を取り消す方法",
+        "id": "送信日時を変える予約を取り消す方法"
+      },
+      {
+        "text": "相手には「予約送信」と表示される？",
+        "id": "相手には予約送信と表示される"
+      }
+    ],
+    "updatedAt": "2026-12-05T01:29:10.595Z"
   },
   {
     "slug": "timetree-rewards-acorns",

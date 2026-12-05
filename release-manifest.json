@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T15:13:36.230Z",
+  "generatedAt": "2026-12-05T01:29:35.506Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 355,
-  "totalBytes": 124902755,
+  "payloadFileCount": 364,
+  "totalBytes": 125429562,
   "files": [
     {
       "path": ".nojekyll",
@@ -139,6 +139,11 @@
       "sha256": "851692f8d6e425314d9026549eac9a1c12af0f65c7fe941fa2cf00445672d7b9"
     },
     {
+      "path": "articles_html/direx-payment-methods.html",
+      "bytes": 54544,
+      "sha256": "bfb1ba4edc341521d692e428e808e531644b55f2af37f85a922de28cb9c6c58d"
+    },
+    {
       "path": "articles_html/Direx.html",
       "bytes": 57024,
       "sha256": "9e2674bc9f9c4ae44891d77ea1cadc303b8d776b3d5c8578c3c3279b6eecc5a2"
@@ -249,6 +254,11 @@
       "sha256": "29d49161b22c8afd9aaaf615bd3c982248a5927dfdb7724b08045d9e761b816a"
     },
     {
+      "path": "articles_html/iphone-game-controller-not-working.html",
+      "bytes": 54788,
+      "sha256": "244532d3289d53e366b45f60d781a9fa32ff7b748a75a27c9275f3476ae65746"
+    },
+    {
       "path": "articles_html/iPhone-PS2-Emulator.html",
       "bytes": 61506,
       "sha256": "dfdb53e82c589e64f9e735d7f6bd01c03194fd282caa11aa5d786c4da0e0ce3d"
@@ -301,7 +311,12 @@
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 57850,
-      "sha256": "60f23f35980701ff6e072d6819245993b14ccf95946518d2819cde7d80aea600"
+      "sha256": "88b9c89e8afda184a4f6646f005ea3c81a1b8eb40fd7c9c658116a3988cca7ff"
+    },
+    {
+      "path": "articles_html/line-scheduled-message-lab-end.html",
+      "bytes": 54792,
+      "sha256": "9079b04057b3915c08710fd0b07999d1835bfc8937ec37a1afefe895dab2c653"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -789,6 +804,11 @@
       "sha256": "fdc4243903e2ab1ffa141454d07bf0aab7d2d99aad634e93c49406c044804780"
     },
     {
+      "path": "images/direx-payment-methods.webp",
+      "bytes": 30814,
+      "sha256": "ae2a3d7d9c5027dac11f0d81e5ed8f159679d0defcb2582d167dad0cfedfeb7d"
+    },
+    {
       "path": "images/dokodemo-diga-free-tv_img1.png",
       "bytes": 5241956,
       "sha256": "30a7cbcfe3846901042a81be5b57dfd42f7f9fe3981ccaaddd4226e6e28e7227"
@@ -909,6 +929,11 @@
       "sha256": "0d0af85664d26dd839cc7f813f28e382d40a274c2e93ecdbc3e82c9e6c35c7a6"
     },
     {
+      "path": "images/iphone-game-controller-not-working.webp",
+      "bytes": 21272,
+      "sha256": "f1153ddb5dcbf3f50c950ccfa2fa86a1d5a1df9fb4a17123167deba71afc6c09"
+    },
+    {
       "path": "images/jre_bank_roi_simulation.png",
       "bytes": 682067,
       "sha256": "9420a65c1ace13b577ad17baa97bb1253ed42b797dd6a60bec5664514ead12e8"
@@ -957,6 +982,11 @@
       "path": "images/line-premium-block.webp",
       "bytes": 12714,
       "sha256": "6d9a992ac483140eb1557b28100aafda89f3e12230a77118252aab13146b3e5c"
+    },
+    {
+      "path": "images/line-scheduled-message-lab-end.webp",
+      "bytes": 26662,
+      "sha256": "b1d9d9fd36603863cc39f4e9e0826a7c077805c5ebb977b79e49f110c0494731"
     },
     {
       "path": "images/moppy-2026-newlife_img1.png",
@@ -1075,8 +1105,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 289306,
-      "sha256": "22240ab5c9d890182f195fc5a76844e16f21c3ac939602f529870914bfd16e3f"
+      "bytes": 293930,
+      "sha256": "f61bae0ac5fef9dc2f28f3e92b39c6e998ab3f60db8667aaeabb98519caa0a04"
     },
     {
       "path": "robots.txt",
@@ -1095,8 +1125,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 27025,
-      "sha256": "16fe759fca6cd2c2b7dd9c86a4491738c6a9dbc1199baa0a7a8e0a8c116094aa"
+      "bytes": 27668,
+      "sha256": "612147a1c539ed3b41bac434480b32fcd6d58b615aaedb53bc7501fdf1c3d21b"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1192,6 +1222,11 @@
       "path": "thumbnails/DePIN.png",
       "bytes": 101882,
       "sha256": "c6115023db220b31cf26ebcf7a9984e4594ad585cf0cdb5e90542bd978231255"
+    },
+    {
+      "path": "thumbnails/direx-payment-methods.png",
+      "bytes": 104049,
+      "sha256": "e9db07a1727968777785e328db2fc1a3e03ee71a9016d6ab0f9d1dfe3f85c037"
     },
     {
       "path": "thumbnails/Direx.png",
@@ -1304,6 +1339,11 @@
       "sha256": "06f9a67e57dd01518bf8ca4d68ebae969d7d889ff5bbf46953786c4d8165ff0c"
     },
     {
+      "path": "thumbnails/iphone-game-controller-not-working.png",
+      "bytes": 70455,
+      "sha256": "c1079c6a6b50411aadc8500f0fbfd3bf463565cd03861605bee3966d7dda6d3c"
+    },
+    {
       "path": "thumbnails/iPhone-PS2-Emulator.png",
       "bytes": 101255,
       "sha256": "a99a7f002d56d09a490b2e4d11a116fc0721dfa40c8e14568e31f7e6454f4d9a"
@@ -1362,6 +1402,11 @@
       "path": "thumbnails/line-premium-block.png",
       "bytes": 95373,
       "sha256": "35f44371719b4661c9f7e101b436c319b237dacb59a9755854d1359f957a5f73"
+    },
+    {
+      "path": "thumbnails/line-scheduled-message-lab-end.png",
+      "bytes": 104164,
+      "sha256": "bb24fe5e2576fa7c2592861d430a3e99590c589d02aedab76dbf3403bb301a3a"
     },
     {
       "path": "thumbnails/LINEPoint.png",
