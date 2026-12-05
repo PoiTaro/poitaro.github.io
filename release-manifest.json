@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T01:29:35.506Z",
+  "generatedAt": "2026-12-05T05:22:54.400Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
   "payloadFileCount": 364,
-  "totalBytes": 125429562,
+  "totalBytes": 125430524,
   "files": [
     {
       "path": ".nojekyll",
@@ -141,12 +141,12 @@
     {
       "path": "articles_html/direx-payment-methods.html",
       "bytes": 54544,
-      "sha256": "bfb1ba4edc341521d692e428e808e531644b55f2af37f85a922de28cb9c6c58d"
+      "sha256": "4265b677cd2865d1e290ef7ec423f1c2fcb9aae177c3bd34f3e5e9051c137fd7"
     },
     {
       "path": "articles_html/Direx.html",
-      "bytes": 57024,
-      "sha256": "9e2674bc9f9c4ae44891d77ea1cadc303b8d776b3d5c8578c3c3279b6eecc5a2"
+      "bytes": 57208,
+      "sha256": "d4471ccae05c09e67d46160a2cf6c9431de6ef88613b9ebe80be951a65d219f8"
     },
     {
       "path": "articles_html/dokodemo-diga-free-tv.html",
@@ -256,7 +256,7 @@
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "244532d3289d53e366b45f60d781a9fa32ff7b748a75a27c9275f3476ae65746"
+      "sha256": "0e619cb3bd865f9587214443459edb44335482800013f29a24a9a6759be86799"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
@@ -265,8 +265,8 @@
     },
     {
       "path": "articles_html/iphone-wii-gamecube-2026.html",
-      "bytes": 66297,
-      "sha256": "1f51d9d4c18e77303b910ef8e9764a14276e5215e2f0805aaa44790fce3b6c99"
+      "bytes": 66622,
+      "sha256": "2193fe13dcdcf4eb207346322a50c2ce72b94f982e1d6d860605daf4397b9412"
     },
     {
       "path": "articles_html/items.html",
@@ -310,13 +310,13 @@
     },
     {
       "path": "articles_html/line-premium-block.html",
-      "bytes": 57850,
-      "sha256": "88b9c89e8afda184a4f6646f005ea3c81a1b8eb40fd7c9c658116a3988cca7ff"
+      "bytes": 58058,
+      "sha256": "84f4aec27db55df3f4dd8e2d8bb233d270c025cd6f50aa9d8024a5e778915a57"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
       "bytes": 54792,
-      "sha256": "9079b04057b3915c08710fd0b07999d1835bfc8937ec37a1afefe895dab2c653"
+      "sha256": "3f04df7abf0649fa9b73b8936913f1c0fec441dbcf645fb333c3c336e9e79778"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -485,8 +485,8 @@
     },
     {
       "path": "articles_html/phone.html",
-      "bytes": 57276,
-      "sha256": "7feff4d42b222b966174869378a4e5da0fd3d2ead3d6a233c427ae4a93c7ac4a"
+      "bytes": 57521,
+      "sha256": "4fdd211bb83ddf395afec5d78af41b80eb214619e06c6b3e224889f1d41c8ee2"
     },
     {
       "path": "articles_html/Pitme.html",
@@ -1106,7 +1106,7 @@
     {
       "path": "posts.json",
       "bytes": 293930,
-      "sha256": "f61bae0ac5fef9dc2f28f3e92b39c6e998ab3f60db8667aaeabb98519caa0a04"
+      "sha256": "6b85d24fb53ca6c852123148d8f1ab2eaa0b7957463793db1f9bf7703b67e021"
     },
     {
       "path": "robots.txt",
@@ -1126,7 +1126,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 27668,
-      "sha256": "612147a1c539ed3b41bac434480b32fcd6d58b615aaedb53bc7501fdf1c3d21b"
+      "sha256": "89e58ec9ae98aa5502de5a5046b2c7595b913198845d4d19b843759fb4093133"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
