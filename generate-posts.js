@@ -185,7 +185,17 @@ function main() {
       const rendered = renderMarkdown(body);
       const stat = fs.statSync(fullPath);
       const datePublished = old?.datePublished || isoPublished(data.date);
-      const dateModified = old?.dateModified || stat.mtime.toISOString();
+      let dateModified = old?.dateModified || stat.mtime.toISOString();
+      if (Object.hasOwn(data, 'dateModified')) {
+        const override = data.dateModified;
+        const parsed = new Date(override);
+        if (typeof override !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(override) ||
+            Number.isNaN(parsed.getTime()) || parsed.toISOString().replace('.000Z', 'Z') !== override ||
+            parsed.getTime() < new Date(datePublished).getTime()) {
+          throw new Error(`${filename}: dateModified は公開日時以降のUTC日時（YYYY-MM-DDTHH:mm:ssZ）を指定してください`);
+        }
+        dateModified = parsed.toISOString();
+      }
       const thumbnail = `../thumbnails/${slug}.png`;
       const absoluteThumbnail = `${SITE_URL}/thumbnails/${encodeURIComponent(slug)}.png`;
       const post = {

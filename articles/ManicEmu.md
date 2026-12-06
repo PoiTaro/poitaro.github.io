@@ -1,6 +1,7 @@
 ---
 title: "Manic Emu for iPhone: How to Import 3DS Games with Files"
 date: "2025-11-05"
+dateModified: "2026-12-06T01:35:40Z"
 image: "https://placehold.co/1280x720/4A90E2/FFFFFF?text=3DS+Games+on+iPhone"
 category: "Gaming"
 description: "Install Manic EMU from the App Store, import a 3DS game file through Import → Files, and check supported formats if it doesn’t show up."
