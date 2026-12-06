@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poitaro.com/</loc>
-    <lastmod>2026-12-05T05:22:32.410Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.439Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://poitaro.com/about.html</loc>
-    <lastmod>2026-12-05T05:22:32.111Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.086Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://poitaro.com/contact.html</loc>
-    <lastmod>2026-12-05T05:22:32.155Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.141Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://poitaro.com/shindan.html</loc>
-    <lastmod>2026-12-05T05:22:32.412Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.441Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -31,26 +31,44 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://poitaro.com/articles_html/iphone-airplay-not-working.html</loc>
+    <lastmod>2026-12-06T01:35:53.109Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/paypay-refund-point-cancel.html</loc>
+    <lastmod>2026-12-06T01:35:53.112Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/receipt-app-submission-deadlines.html</loc>
+    <lastmod>2026-12-06T01:35:53.113Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://poitaro.com/articles_html/direx-payment-methods.html</loc>
-    <lastmod>2026-12-05T05:22:32.125Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.104Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-game-controller-not-working.html</loc>
-    <lastmod>2026-12-05T05:22:32.129Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.109Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-premium-block.html</loc>
-    <lastmod>2026-12-05T05:22:32.129Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.109Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-scheduled-message-lab-end.html</loc>
-    <lastmod>2026-12-05T05:22:32.130Z</lastmod>
+    <lastmod>2026-12-06T01:35:53.109Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

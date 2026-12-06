@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T05:22:54.400Z",
+  "generatedAt": "2026-12-06T01:36:19.662Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 364,
-  "totalBytes": 125430524,
+  "payloadFileCount": 373,
+  "totalBytes": 125947100,
   "files": [
     {
       "path": ".nojekyll",
@@ -140,8 +140,8 @@
     },
     {
       "path": "articles_html/direx-payment-methods.html",
-      "bytes": 54544,
-      "sha256": "4265b677cd2865d1e290ef7ec423f1c2fcb9aae177c3bd34f3e5e9051c137fd7"
+      "bytes": 54741,
+      "sha256": "5eef99dc671c3654fe824178b0bc441f64f070f560e5125bc31609e35c289a1f"
     },
     {
       "path": "articles_html/Direx.html",
@@ -250,13 +250,18 @@
     },
     {
       "path": "articles_html/iphone-2devices-simless.html",
-      "bytes": 68416,
-      "sha256": "29d49161b22c8afd9aaaf615bd3c982248a5927dfdb7724b08045d9e761b816a"
+      "bytes": 68653,
+      "sha256": "e48ec9e3ad15b56bdf57f47fb46a61cf89f86648182ca57d7b10fd2259e62e24"
+    },
+    {
+      "path": "articles_html/iphone-airplay-not-working.html",
+      "bytes": 54091,
+      "sha256": "174147cfe4e085d333ff72b4547d8757af08bb2eb28abd88849737edd740d69c"
     },
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "0e619cb3bd865f9587214443459edb44335482800013f29a24a9a6759be86799"
+      "sha256": "dc6d614701ad9a017831ed099ffe1d56eb4c7220d87f86a29a10109e3f246647"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
@@ -311,12 +316,12 @@
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 58058,
-      "sha256": "84f4aec27db55df3f4dd8e2d8bb233d270c025cd6f50aa9d8024a5e778915a57"
+      "sha256": "2c560a9157ddbeeb49d761179fbf89e8cb2b6af7108918a27065bc127f3a5769"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
       "bytes": 54792,
-      "sha256": "3f04df7abf0649fa9b73b8936913f1c0fec441dbcf645fb333c3c336e9e79778"
+      "sha256": "b4df09cce9caca9d212cb1a8bc35be470cc3af5d948368fb0c405e7688b258f8"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -370,8 +375,8 @@
     },
     {
       "path": "articles_html/ManicEmu.html",
-      "bytes": 62527,
-      "sha256": "a720bd5647d8db741ba4f38f2ce2c78787f9300f86443f9c9eafb3aa54354794"
+      "bytes": 51498,
+      "sha256": "a9d126e95a39aa94eb6544c0ad8480775128ea1ae6de03c9263c11d6be5c8f15"
     },
     {
       "path": "articles_html/Minecraft.html",
@@ -464,6 +469,11 @@
       "sha256": "26029a318e120e162f75bc90b49e7d8e76a6adc6730f709cd270a4ab75f4d76d"
     },
     {
+      "path": "articles_html/paypay-refund-point-cancel.html",
+      "bytes": 54162,
+      "sha256": "3a8e36511d0de18bd24a0e1bbf706b9e4996978bb10578048c9d7efa7c7e4b8f"
+    },
+    {
       "path": "articles_html/paypay-support-local-2026-07.html",
       "bytes": 62104,
       "sha256": "0851601dd73f61d8fd7bdc0e6a2977f2ce157c5838c6f11d1fd3262fcbc2c278"
@@ -537,6 +547,11 @@
       "path": "articles_html/RakutenKaiaku.html",
       "bytes": 73187,
       "sha256": "cb79627979bed7ea0a633be147a7a5c69350ba433d5d69deb12e509aea9d24b7"
+    },
+    {
+      "path": "articles_html/receipt-app-submission-deadlines.html",
+      "bytes": 53734,
+      "sha256": "8805b08bdfcc572984fcf45ae223885bfe0506170ac7dac5bf492deb3146f554"
     },
     {
       "path": "articles_html/ReceiTame.html",
@@ -635,8 +650,8 @@
     },
     {
       "path": "articles_html/timetree-rewards-acorns.html",
-      "bytes": 58464,
-      "sha256": "90bca2d87ccde2cfe8d24b010d5602dc2c0e3702ec3197bd6468776e564d9f2e"
+      "bytes": 58757,
+      "sha256": "28c93325155f9bdac018fc899974f5fe70393830d8a41b88e220e7ec252d0cac"
     },
     {
       "path": "articles_html/toho.html",
@@ -929,6 +944,11 @@
       "sha256": "0d0af85664d26dd839cc7f813f28e382d40a274c2e93ecdbc3e82c9e6c35c7a6"
     },
     {
+      "path": "images/iphone-airplay-not-working.webp",
+      "bytes": 36606,
+      "sha256": "ccb2639e6fd7036be7acc8c2bbc87cc8e6041c5e86467c9c32d67ef73c617273"
+    },
+    {
       "path": "images/iphone-game-controller-not-working.webp",
       "bytes": 21272,
       "sha256": "f1153ddb5dcbf3f50c950ccfa2fa86a1d5a1df9fb4a17123167deba71afc6c09"
@@ -1012,6 +1032,16 @@
       "path": "images/paypay-gold-loss_img2.PNG",
       "bytes": 4423440,
       "sha256": "6fee9b5b4dc4cdc0d6eaea2156042e17349e34e28e1b6c4ba361d60f3fe7dbbf"
+    },
+    {
+      "path": "images/paypay-refund-point-cancel.webp",
+      "bytes": 21706,
+      "sha256": "e848145a4ebb0d2b3e852102406b8038a0bacc19d9d9203d77438e01e073d2c4"
+    },
+    {
+      "path": "images/receipt-app-submission-deadlines.webp",
+      "bytes": 24986,
+      "sha256": "e913834ccd1642ffde8baa8de934d2249507165b1e13602211f8bc6e2506c6f6"
     },
     {
       "path": "images/revolving_payment_warning.png",
@@ -1105,8 +1135,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 293930,
-      "sha256": "6b85d24fb53ca6c852123148d8f1ab2eaa0b7957463793db1f9bf7703b67e021"
+      "bytes": 297659,
+      "sha256": "a7ca6c9aa35d4743b09ad20cc0376d46f01095ac5a0dc223fa37a483fd86d64d"
     },
     {
       "path": "robots.txt",
@@ -1125,8 +1155,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 27668,
-      "sha256": "89e58ec9ae98aa5502de5a5046b2c7595b913198845d4d19b843759fb4093133"
+      "bytes": 28310,
+      "sha256": "4ff09ed22236f5f95aa142f4a83f1cc92b205016331e116f92182ff2c783b444"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1337,6 +1367,11 @@
       "path": "thumbnails/iphone-2devices-simless.png",
       "bytes": 101912,
       "sha256": "06f9a67e57dd01518bf8ca4d68ebae969d7d889ff5bbf46953786c4d8165ff0c"
+    },
+    {
+      "path": "thumbnails/iphone-airplay-not-working.png",
+      "bytes": 94617,
+      "sha256": "1146fb6a1e4b331de7bd4a74961476cd8d6a11ecee01c2043a90531f327fa438"
     },
     {
       "path": "thumbnails/iphone-game-controller-not-working.png",
@@ -1564,6 +1599,11 @@
       "sha256": "f6b0145ce69e905f87c2c22e69bc273500a5d1e32b60432700126a2f288a4f0f"
     },
     {
+      "path": "thumbnails/paypay-refund-point-cancel.png",
+      "bytes": 100636,
+      "sha256": "e6d12f44b819dda7fe2a3173f1c3edb872145b6f08d3bcc2d296098a3835a721"
+    },
+    {
       "path": "thumbnails/paypay-support-local-2026-07.png",
       "bytes": 109782,
       "sha256": "a77d25affeb339f1f8de9fcfc4bd0bed72fb79e0ab77ac4442b4b6f6b90a1253"
@@ -1642,6 +1682,11 @@
       "path": "thumbnails/RakutenKaiaku.png",
       "bytes": 106870,
       "sha256": "9ce2eb3f2cf4f74ca1762855ba2a4e2a16b567bf69c6dd92e43514c62294edef"
+    },
+    {
+      "path": "thumbnails/receipt-app-submission-deadlines.png",
+      "bytes": 81969,
+      "sha256": "f4025a4df83ad04a3042ac2fe6de298809ec54778efe615781cef417acd304b6"
     },
     {
       "path": "thumbnails/ReceiTame.png",

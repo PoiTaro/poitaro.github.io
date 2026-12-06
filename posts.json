@@ -49,13 +49,117 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "iphone-airplay-not-working",
+    "url": "articles_html/iphone-airplay-not-working.html",
+    "title": "iPhoneのAirPlayができないときは？テレビが出ない・動画だけ映らない場合の確認順",
+    "date": "2026-12-06",
+    "datePublished": "2026-12-05T15:00:00.000Z",
+    "dateModified": "2026-12-06T01:35:53.109Z",
+    "dateModifiedLabel": "2026-12-06",
+    "category": "iPhone活用術",
+    "categoryColor": "blue",
+    "image": "../thumbnails/iphone-airplay-not-working.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/iphone-airplay-not-working.png",
+    "ogImage": "https://poitaro.com/thumbnails/iphone-airplay-not-working.png",
+    "description": "iPhoneのAirPlayでテレビが見つからない場合と、写真は映るのに動画アプリだけ映らない場合を分けて、設定の確認順を解説します。",
+    "tags": [
+      "iPhone",
+      "AirPlay",
+      "画面ミラーリング",
+      "テレビ"
+    ],
+    "toc": [
+      {
+        "text": "テレビが接続先に出てこない",
+        "id": "テレビが接続先に出てこない"
+      },
+      {
+        "text": "テレビは出るけれど、特定の動画だけ映らない",
+        "id": "テレビは出るけれど特定の動画だけ映らない"
+      },
+      {
+        "text": "音だけ出ない場合",
+        "id": "音だけ出ない場合"
+      }
+    ],
+    "updatedAt": "2026-12-06T01:35:53.109Z"
+  },
+  {
+    "slug": "paypay-refund-point-cancel",
+    "url": "articles_html/paypay-refund-point-cancel.html",
+    "title": "PayPayで返金されたのに「ポイント付与取消」？残高と取引履歴の見分け方",
+    "date": "2026-12-06",
+    "datePublished": "2026-12-05T15:00:00.000Z",
+    "dateModified": "2026-12-06T01:35:53.112Z",
+    "dateModifiedLabel": "2026-12-06",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/paypay-refund-point-cancel.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/paypay-refund-point-cancel.png",
+    "ogImage": "https://poitaro.com/thumbnails/paypay-refund-point-cancel.png",
+    "description": "PayPayの返品・キャンセル後に表示される返金処理完了、取引完了、ポイント付与取消の違いと、返金の確認場所を解説します。",
+    "tags": [
+      "PayPay",
+      "返金",
+      "ポイント",
+      "取引履歴"
+    ],
+    "toc": [
+      {
+        "text": "まず、PayPayの取引履歴で買い物を開く",
+        "id": "まずpaypayの取引履歴で買い物を開く"
+      },
+      {
+        "text": "「返金」だけに絞って探す方法",
+        "id": "返金だけに絞って探す方法"
+      },
+      {
+        "text": "「付与取消」は、支払いに使ったポイントとは別",
+        "id": "付与取消は支払いに使ったポイントとは別"
+      }
+    ],
+    "updatedAt": "2026-12-06T01:35:53.112Z"
+  },
+  {
+    "slug": "receipt-app-submission-deadlines",
+    "url": "articles_html/receipt-app-submission-deadlines.html",
+    "title": "レシートポイ活は何日前まで？ONE・楽天パシャで見落としやすい投稿期限",
+    "date": "2026-12-06",
+    "datePublished": "2026-12-05T15:00:00.000Z",
+    "dateModified": "2026-12-06T01:35:53.113Z",
+    "dateModifiedLabel": "2026-12-06",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/receipt-app-submission-deadlines.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/receipt-app-submission-deadlines.png",
+    "ogImage": "https://poitaro.com/thumbnails/receipt-app-submission-deadlines.png",
+    "description": "レシートポイ活の期限は購入日と送信締切を別々に確認。ONEのなんでもレシートと楽天パシャのクーポンを例に整理します。",
+    "tags": [
+      "レシート",
+      "ポイ活",
+      "ONE",
+      "楽天パシャ"
+    ],
+    "toc": [
+      {
+        "text": "「買った日」と「送信が終わる日」は別",
+        "id": "買った日と送信が終わる日は別"
+      },
+      {
+        "text": "昔の「きょうのレシート」の記事を見たときは？",
+        "id": "昔のきょうのレシートの記事を見たときは"
+      }
+    ],
+    "updatedAt": "2026-12-06T01:35:53.113Z"
+  },
+  {
     "slug": "direx-payment-methods",
     "url": "articles_html/direx-payment-methods.html",
     "title": "ダイレックスでPayPay・楽天ペイは使える？支払い方法をレジに並ぶ前に確認",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-05T05:22:32.125Z",
-    "dateModifiedLabel": "2026-12-05",
+    "dateModified": "2026-12-06T01:35:53.104Z",
+    "dateModifiedLabel": "2026-12-06",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/direx-payment-methods.png",
@@ -83,7 +187,7 @@
         "id": "ポイントカードも出したいときは"
       }
     ],
-    "updatedAt": "2026-12-05T05:22:32.125Z"
+    "updatedAt": "2026-12-06T01:35:53.104Z"
   },
   {
     "slug": "iphone-game-controller-not-working",
@@ -91,8 +195,8 @@
     "title": "iPhoneでゲームコントローラーがつながらない・反応しないときの直し方",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-05T05:22:32.129Z",
-    "dateModifiedLabel": "2026-12-05",
+    "dateModified": "2026-12-06T01:35:53.109Z",
+    "dateModifiedLabel": "2026-12-06",
     "category": "ゲーム",
     "categoryColor": "purple",
     "image": "../thumbnails/iphone-game-controller-not-working.png",
@@ -120,7 +224,7 @@
         "id": "有線でつなぐならケーブルも確認"
       }
     ],
-    "updatedAt": "2026-12-05T05:22:32.129Z"
+    "updatedAt": "2026-12-06T01:35:53.109Z"
   },
   {
     "slug": "line-premium-block",
@@ -128,8 +232,8 @@
     "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-05T05:22:32.129Z",
-    "dateModifiedLabel": "2026-12-05",
+    "dateModified": "2026-12-06T01:35:53.109Z",
+    "dateModifiedLabel": "2026-12-06",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-premium-block.png",
@@ -160,7 +264,7 @@
         "id": "無料期間が終わったあとや解除したときは"
       }
     ],
-    "updatedAt": "2026-12-05T05:22:32.129Z"
+    "updatedAt": "2026-12-06T01:35:53.109Z"
   },
   {
     "slug": "line-scheduled-message-lab-end",
@@ -168,8 +272,8 @@
     "title": "LINEの予約送信、12月9日の無料提供終了でどうなる？設定済みの予約と取消方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-05T05:22:32.130Z",
-    "dateModifiedLabel": "2026-12-05",
+    "dateModified": "2026-12-06T01:35:53.109Z",
+    "dateModifiedLabel": "2026-12-06",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-scheduled-message-lab-end.png",
@@ -196,7 +300,7 @@
         "id": "相手には予約送信と表示される"
       }
     ],
-    "updatedAt": "2026-12-05T05:22:32.130Z"
+    "updatedAt": "2026-12-06T01:35:53.109Z"
   },
   {
     "slug": "timetree-rewards-acorns",
@@ -4387,7 +4491,7 @@
   {
     "slug": "ManicEmu",
     "url": "articles_html/ManicEmu.html",
-    "title": "Manic Emu iPhone Guide: How to Play 3DS Games from the App Store (2025)",
+    "title": "Manic Emu for iPhone: How to Import 3DS Games with Files",
     "date": "2025-11-05",
     "datePublished": "2025-11-04T15:00:00.000Z",
     "dateModified": "2026-09-04T04:02:12.104Z",
@@ -4397,7 +4501,7 @@
     "image": "../thumbnails/ManicEmu.png",
     "imageAbsolute": "https://poitaro.com/thumbnails/ManicEmu.png",
     "ogImage": "https://poitaro.com/thumbnails/ManicEmu.png",
-    "description": "It's finally here! Manic Emu is on the App Store. Learn how to install it, set it up, and legally play your entire 3DS game library right on your iPhone.",
+    "description": "Install Manic EMU from the App Store, import a 3DS game file through Import → Files, and check supported formats if it doesn’t show up.",
     "tags": [
       "Manic Emu",
       "3DS",
@@ -4410,32 +4514,12 @@
     ],
     "toc": [
       {
-        "text": "What is Manic Emu?",
-        "id": "whatismanicemu"
+        "text": "How to import a 3DS game file",
+        "id": "howtoimporta3dsgamefile"
       },
       {
-        "text": "【The Most Important Part】The Legality of 3DS Games (ROMs)",
-        "id": "themostimportantpartthelegalityof3dsgamesroms"
-      },
-      {
-        "text": "How to Install Manic Emu (The New, Easy Way!)",
-        "id": "howtoinstallmanicemutheneweasyway"
-      },
-      {
-        "text": "How to Use Manic Emu & Play Your Games",
-        "id": "howtousemanicemuplayyourgames"
-      },
-      {
-        "text": "Recommended Settings for Best Performance",
-        "id": "recommendedsettingsforbestperformance"
-      },
-      {
-        "text": "Benefits vs. Drawbacks of Manic Emu",
-        "id": "benefitsvsdrawbacksofmanicemu"
-      },
-      {
-        "text": "Summary",
-        "id": "summary"
+        "text": "The game doesn't show up, or won't launch",
+        "id": "thegamedoesntshowuporwontlaunch"
       }
     ],
     "updatedAt": "2026-09-04T04:02:12.104Z"
