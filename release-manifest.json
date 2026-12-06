@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:36:19.662Z",
+  "generatedAt": "2026-12-06T07:11:42.836Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
@@ -141,7 +141,7 @@
     {
       "path": "articles_html/direx-payment-methods.html",
       "bytes": 54741,
-      "sha256": "5eef99dc671c3654fe824178b0bc441f64f070f560e5125bc31609e35c289a1f"
+      "sha256": "79ef7ff07eab85181c2312efc129600cfd5fec836120e1e9c5fecef23bc9bfdf"
     },
     {
       "path": "articles_html/Direx.html",
@@ -256,12 +256,12 @@
     {
       "path": "articles_html/iphone-airplay-not-working.html",
       "bytes": 54091,
-      "sha256": "174147cfe4e085d333ff72b4547d8757af08bb2eb28abd88849737edd740d69c"
+      "sha256": "05ec9d8fa6d76482bc2020aa54765f9d223cecbd0a0d0ad663eaa7d56c8176fa"
     },
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "dc6d614701ad9a017831ed099ffe1d56eb4c7220d87f86a29a10109e3f246647"
+      "sha256": "ef116d3e307a71efca6edbee6ed479daff4b6388b92ff0c5b996ebf0a5770ea6"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
@@ -316,12 +316,12 @@
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 58058,
-      "sha256": "2c560a9157ddbeeb49d761179fbf89e8cb2b6af7108918a27065bc127f3a5769"
+      "sha256": "68b7efafce79b3adde39de96f2d696577289ca6e5b5a5e759d3e3af2dc04d9b4"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
       "bytes": 54792,
-      "sha256": "b4df09cce9caca9d212cb1a8bc35be470cc3af5d948368fb0c405e7688b258f8"
+      "sha256": "e25b85af3b467f463e1fe7f57531fd0beda138e0964eeb32a628cd9ee58c792e"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -376,7 +376,7 @@
     {
       "path": "articles_html/ManicEmu.html",
       "bytes": 51498,
-      "sha256": "a9d126e95a39aa94eb6544c0ad8480775128ea1ae6de03c9263c11d6be5c8f15"
+      "sha256": "c17f0d7d98dd86e9af7d8cfe8cab2cc267fad00573e9e69a418cd766409ea649"
     },
     {
       "path": "articles_html/Minecraft.html",
@@ -471,7 +471,7 @@
     {
       "path": "articles_html/paypay-refund-point-cancel.html",
       "bytes": 54162,
-      "sha256": "3a8e36511d0de18bd24a0e1bbf706b9e4996978bb10578048c9d7efa7c7e4b8f"
+      "sha256": "10d9ee8152e262df8b7dddb786ea636c24429fb4535749217727c61153d5fd3a"
     },
     {
       "path": "articles_html/paypay-support-local-2026-07.html",
@@ -551,7 +551,7 @@
     {
       "path": "articles_html/receipt-app-submission-deadlines.html",
       "bytes": 53734,
-      "sha256": "8805b08bdfcc572984fcf45ae223885bfe0506170ac7dac5bf492deb3146f554"
+      "sha256": "ca1107eeee71b1e7986cfcd302e2852a31d791880edb831885a86ff70b06399f"
     },
     {
       "path": "articles_html/ReceiTame.html",
@@ -1136,7 +1136,7 @@
     {
       "path": "posts.json",
       "bytes": 297659,
-      "sha256": "a7ca6c9aa35d4743b09ad20cc0376d46f01095ac5a0dc223fa37a483fd86d64d"
+      "sha256": "4d50432db9c41967c192652f606d8e1ebe64470fa068324f395399322db2cb76"
     },
     {
       "path": "robots.txt",
@@ -1156,7 +1156,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 28310,
-      "sha256": "4ff09ed22236f5f95aa142f4a83f1cc92b205016331e116f92182ff2c783b444"
+      "sha256": "3b7a9eeb5159ee5a0de4037ea71693be5163bdca3e37bc91e2c55926f674d419"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
