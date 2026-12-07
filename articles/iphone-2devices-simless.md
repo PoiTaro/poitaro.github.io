@@ -170,3 +170,5 @@ iPhoneは、数年前のモデルであっても、その処理能力は非常�
 きっと、あなたの生活を少しだけ便利で、豊かなものにしてくれるはずです。
 
 余ったiPhoneの写真や動画をテレビに映したいときは、[AirPlayでテレビが出ない・動画だけ映らない場合の確認順](./iphone-airplay-not-working.html)も参考にしてください。
+
+機種変更で古い端末を手放す予定なら、[Appleウォレットのマイナンバーカードを新しいiPhoneで使う手順](./iphone-mynumber-card-device-switch.html)も確認しておきましょう。
