@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T07:11:42.836Z",
+  "generatedAt": "2026-12-07T01:50:44.016Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 373,
-  "totalBytes": 125947100,
+  "payloadFileCount": 382,
+  "totalBytes": 126529725,
   "files": [
     {
       "path": ".nojekyll",
@@ -140,8 +140,8 @@
     },
     {
       "path": "articles_html/direx-payment-methods.html",
-      "bytes": 54741,
-      "sha256": "79ef7ff07eab85181c2312efc129600cfd5fec836120e1e9c5fecef23bc9bfdf"
+      "bytes": 54946,
+      "sha256": "87330dcaf84dcd4f5dd3fea1535e67c2affb449b0a48a8b2c9400dd8b3986160"
     },
     {
       "path": "articles_html/Direx.html",
@@ -250,18 +250,23 @@
     },
     {
       "path": "articles_html/iphone-2devices-simless.html",
-      "bytes": 68653,
-      "sha256": "e48ec9e3ad15b56bdf57f47fb46a61cf89f86648182ca57d7b10fd2259e62e24"
+      "bytes": 68890,
+      "sha256": "8fe363767ab10e3295e8b2bd7cd998ee3010a79a1ec24484cd0c0840d246cf1a"
     },
     {
       "path": "articles_html/iphone-airplay-not-working.html",
       "bytes": 54091,
-      "sha256": "05ec9d8fa6d76482bc2020aa54765f9d223cecbd0a0d0ad663eaa7d56c8176fa"
+      "sha256": "2fa995906bc4d46c884e6e32ea4ed12169881267859faa1142203b2740b3962a"
     },
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "ef116d3e307a71efca6edbee6ed479daff4b6388b92ff0c5b996ebf0a5770ea6"
+      "sha256": "4ec4d1ddefd6b463ef3f29f58dce3bdeaa38d18358180d85765628385f689b5f"
+    },
+    {
+      "path": "articles_html/iphone-mynumber-card-device-switch.html",
+      "bytes": 53458,
+      "sha256": "5962594dbc3a2f9c123eb2efb43a9c7e7fd62f5789bd3a0691f6fc995ab8b1a2"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
@@ -309,6 +314,11 @@
       "sha256": "b677bf8f4eab394a49f19b83dbd22822d9a4e0a8d10c26fe39eca0af06e72d48"
     },
     {
+      "path": "articles_html/limited-points-expiry-paypay-rakuten.html",
+      "bytes": 54289,
+      "sha256": "bd975d5e128dda69a6e885e0c43e26d37672ce5ad54cd85a930615e08ac6c08c"
+    },
+    {
       "path": "articles_html/line_point_urawaza.html",
       "bytes": 66550,
       "sha256": "66412b4288ea6ec0334491eb83a86d5c127b7ef2593281cf7f8c93240ef7406c"
@@ -316,12 +326,12 @@
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 58058,
-      "sha256": "68b7efafce79b3adde39de96f2d696577289ca6e5b5a5e759d3e3af2dc04d9b4"
+      "sha256": "9247c717e5d1096825944c1835462a978576bdcd3751080cdb431b28c7eb674f"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
       "bytes": 54792,
-      "sha256": "e25b85af3b467f463e1fe7f57531fd0beda138e0964eeb32a628cd9ee58c792e"
+      "sha256": "c8bec4981eec01a55c22a92f364f14d4b8f05d52309bad54964e8ec41c5c48c2"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -470,8 +480,8 @@
     },
     {
       "path": "articles_html/paypay-refund-point-cancel.html",
-      "bytes": 54162,
-      "sha256": "10d9ee8152e262df8b7dddb786ea636c24429fb4535749217727c61153d5fd3a"
+      "bytes": 54366,
+      "sha256": "42a9382ac3b9998dfeea51fc32a9ba35bd6ce74e2ebdadbb3b75be9da362c295"
     },
     {
       "path": "articles_html/paypay-support-local-2026-07.html",
@@ -534,6 +544,11 @@
       "sha256": "3d7c6f9bedda46dbd479abcc0904d76a952a7016686b31265b4a7ff4fad9905d"
     },
     {
+      "path": "articles_html/rakuten-pay-winter-three-stores-2026.html",
+      "bytes": 54314,
+      "sha256": "99ca61e3f3401f0d9b0165601c154c28e21757be99f46e0994b0592d2fae8213"
+    },
+    {
       "path": "articles_html/rakuten-spu-guide.html",
       "bytes": 50612,
       "sha256": "e6e5821abfc3bcaeac64f59fe75dfeb42a0d79ee25a3f91815c2521648571e85"
@@ -551,7 +566,7 @@
     {
       "path": "articles_html/receipt-app-submission-deadlines.html",
       "bytes": 53734,
-      "sha256": "ca1107eeee71b1e7986cfcd302e2852a31d791880edb831885a86ff70b06399f"
+      "sha256": "751975d557c9c178e4e4f9caefe09ade75634670690f389f0c49b37d87289609"
     },
     {
       "path": "articles_html/ReceiTame.html",
@@ -954,6 +969,11 @@
       "sha256": "f1153ddb5dcbf3f50c950ccfa2fa86a1d5a1df9fb4a17123167deba71afc6c09"
     },
     {
+      "path": "images/iphone-mynumber-card-device-switch.webp",
+      "bytes": 22354,
+      "sha256": "32411f8d73d35488df151e0bcdb6a120557338f873e38fc48627f90360afecdf"
+    },
+    {
       "path": "images/jre_bank_roi_simulation.png",
       "bytes": 682067,
       "sha256": "9420a65c1ace13b577ad17baa97bb1253ed42b797dd6a60bec5664514ead12e8"
@@ -967,6 +987,11 @@
       "path": "images/kauche-farm-invite-za4y6qh-2026.jpg",
       "bytes": 157227,
       "sha256": "b5a418052f9e82c50e94a0a1339b6d52eb97caa075fedfd93cb378c273b58928"
+    },
+    {
+      "path": "images/limited-points-expiry-paypay-rakuten.webp",
+      "bytes": 35388,
+      "sha256": "a1b369ab1ed89dfd552ce1aae2afdb093b50b54acbd630981cd9322d26846ff7"
     },
     {
       "path": "images/line_point_urawaza_img1.png",
@@ -1037,6 +1062,11 @@
       "path": "images/paypay-refund-point-cancel.webp",
       "bytes": 21706,
       "sha256": "e848145a4ebb0d2b3e852102406b8038a0bacc19d9d9203d77438e01e073d2c4"
+    },
+    {
+      "path": "images/rakuten-pay-winter-three-stores-2026.webp",
+      "bytes": 61262,
+      "sha256": "3ee8ae1fb57608efc3947d587561a0bd90cc0c74176e35124e18c09962bb9005"
     },
     {
       "path": "images/receipt-app-submission-deadlines.webp",
@@ -1135,8 +1165,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 297659,
-      "sha256": "4d50432db9c41967c192652f606d8e1ebe64470fa068324f395399322db2cb76"
+      "bytes": 302308,
+      "sha256": "02c1e61e78e54fe27643cf91a568ccb3cd08e95eeec1fc1ab1902ff3ea1cc309"
     },
     {
       "path": "robots.txt",
@@ -1155,8 +1185,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 28310,
-      "sha256": "3b7a9eeb5159ee5a0de4037ea71693be5163bdca3e37bc91e2c55926f674d419"
+      "bytes": 28974,
+      "sha256": "243b875891875832f16dec88e6e1048617498e5a3719981bef05fdd113332ad2"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1379,6 +1409,11 @@
       "sha256": "c1079c6a6b50411aadc8500f0fbfd3bf463565cd03861605bee3966d7dda6d3c"
     },
     {
+      "path": "thumbnails/iphone-mynumber-card-device-switch.png",
+      "bytes": 100402,
+      "sha256": "fda3f9830050c65d6668a494ffaadd16f1156af6179d3f253019cfdc1382947f"
+    },
+    {
       "path": "thumbnails/iPhone-PS2-Emulator.png",
       "bytes": 101255,
       "sha256": "a99a7f002d56d09a490b2e4d11a116fc0721dfa40c8e14568e31f7e6454f4d9a"
@@ -1427,6 +1462,11 @@
       "path": "thumbnails/kurasiru.jpg",
       "bytes": 241298,
       "sha256": "3ee0f24a2dce629b04e8d44bc5723d50b117fb3a82555950b9cdbe9496e6334d"
+    },
+    {
+      "path": "thumbnails/limited-points-expiry-paypay-rakuten.png",
+      "bytes": 104761,
+      "sha256": "dedfa3f9288b48604ab8b23c919f1ab907342b701be9faa7a2593c40875a0b36"
     },
     {
       "path": "thumbnails/line_point_urawaza.png",
@@ -1667,6 +1707,11 @@
       "path": "thumbnails/Raku.png",
       "bytes": 108136,
       "sha256": "b43cc107a5db23f0090ffd992127ccc2ac5808a5e4885a190b8bd76730a16f7d"
+    },
+    {
+      "path": "thumbnails/rakuten-pay-winter-three-stores-2026.png",
+      "bytes": 90438,
+      "sha256": "8e9e000fc24be12d25b928edcba0bd5cbc7fc4f94d89c09273699b7adfec4ca7"
     },
     {
       "path": "thumbnails/rakuten-spu-guide.png",

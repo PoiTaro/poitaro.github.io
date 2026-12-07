@@ -49,13 +49,117 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "iphone-mynumber-card-device-switch",
+    "url": "articles_html/iphone-mynumber-card-device-switch.html",
+    "title": "iPhoneのマイナンバーカードは機種変更で引き継げる？旧端末と新端末でやること",
+    "date": "2026-12-07",
+    "datePublished": "2026-12-06T15:00:00.000Z",
+    "dateModified": "2026-12-07T01:50:16.836Z",
+    "dateModifiedLabel": "2026-12-07",
+    "category": "iPhone活用術",
+    "categoryColor": "blue",
+    "image": "../thumbnails/iphone-mynumber-card-device-switch.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/iphone-mynumber-card-device-switch.png",
+    "ogImage": "https://poitaro.com/thumbnails/iphone-mynumber-card-device-switch.png",
+    "description": "iPhoneのマイナンバーカードを機種変更するときの手順。古い端末が手元にある場合、返却済みの場合、追加が朝まで待ちになる場合を整理。",
+    "tags": [
+      "iPhone",
+      "マイナンバーカード",
+      "機種変更",
+      "Appleウォレット"
+    ],
+    "toc": [
+      {
+        "text": "古いiPhoneが手元にある場合",
+        "id": "古いiphoneが手元にある場合"
+      },
+      {
+        "text": "新しいiPhoneで用意するもの",
+        "id": "新しいiphoneで用意するもの"
+      }
+    ],
+    "updatedAt": "2026-12-07T01:50:16.836Z"
+  },
+  {
+    "slug": "limited-points-expiry-paypay-rakuten",
+    "url": "articles_html/limited-points-expiry-paypay-rakuten.html",
+    "title": "PayPay・楽天の期間限定ポイントはいつ失効？有効期限と使える先の確認方法",
+    "date": "2026-12-07",
+    "datePublished": "2026-12-06T15:00:00.000Z",
+    "dateModified": "2026-12-07T01:50:16.836Z",
+    "dateModifiedLabel": "2026-12-07",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/limited-points-expiry-paypay-rakuten.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/limited-points-expiry-paypay-rakuten.png",
+    "ogImage": "https://poitaro.com/thumbnails/limited-points-expiry-paypay-rakuten.png",
+    "description": "PayPayと楽天の期間限定ポイントはどこで有効期限を見る？失効する額の確認方法、通常ポイントとの違い、使える先を整理します。",
+    "tags": [
+      "PayPay",
+      "楽天ポイント",
+      "期間限定ポイント",
+      "有効期限"
+    ],
+    "toc": [
+      {
+        "text": "PayPay：ホームの「ポイント」から見る",
+        "id": "paypayホームのポイントから見る"
+      },
+      {
+        "text": "楽天：PointClubで「何日に何ポイント」が見える",
+        "id": "楽天pointclubで何日に何ポイントが見える"
+      },
+      {
+        "text": "期限が近いときは、合計より先に使い道を確認",
+        "id": "期限が近いときは合計より先に使い道を確認"
+      }
+    ],
+    "updatedAt": "2026-12-07T01:50:16.836Z"
+  },
+  {
+    "slug": "rakuten-pay-winter-three-stores-2026",
+    "url": "articles_html/rakuten-pay-winter-three-stores-2026.html",
+    "title": "楽天ペイの冬キャンペーン「3店舗で1万ポイント」は全員？500円と店舗数の数え方",
+    "date": "2026-12-07",
+    "datePublished": "2026-12-06T15:00:00.000Z",
+    "dateModified": "2026-12-07T01:50:16.839Z",
+    "dateModifiedLabel": "2026-12-07",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/rakuten-pay-winter-three-stores-2026.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/rakuten-pay-winter-three-stores-2026.png",
+    "ogImage": "https://poitaro.com/thumbnails/rakuten-pay-winter-three-stores-2026.png",
+    "description": "楽天ペイの2026年冬キャンペーンのうち、異なる3店舗・合計500円の抽選条件を解説。1万ポイントは抽選で、同じ店で3回は対象条件を満たしません。",
+    "tags": [
+      "楽天ペイ",
+      "キャンペーン",
+      "楽天ポイント",
+      "コード決済"
+    ],
+    "toc": [
+      {
+        "text": "500円は1店舗ずつではなく、対象の支払いの合計",
+        "id": "500円は1店舗ずつではなく対象の支払いの合計"
+      },
+      {
+        "text": "別のお店で払ったつもりでも、数え方に注意",
+        "id": "別のお店で払ったつもりでも数え方に注意"
+      },
+      {
+        "text": "「デビューボーナス」とは別のキャンペーン",
+        "id": "デビューボーナスとは別のキャンペーン"
+      }
+    ],
+    "updatedAt": "2026-12-07T01:50:16.839Z"
+  },
+  {
     "slug": "iphone-airplay-not-working",
     "url": "articles_html/iphone-airplay-not-working.html",
     "title": "iPhoneのAirPlayができないときは？テレビが出ない・動画だけ映らない場合の確認順",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.133Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.835Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "iPhone活用術",
     "categoryColor": "blue",
     "image": "../thumbnails/iphone-airplay-not-working.png",
@@ -82,7 +186,7 @@
         "id": "音だけ出ない場合"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.133Z"
+    "updatedAt": "2026-12-07T01:50:16.835Z"
   },
   {
     "slug": "paypay-refund-point-cancel",
@@ -90,8 +194,8 @@
     "title": "PayPayで返金されたのに「ポイント付与取消」？残高と取引履歴の見分け方",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.136Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.838Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/paypay-refund-point-cancel.png",
@@ -118,7 +222,7 @@
         "id": "付与取消は支払いに使ったポイントとは別"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.136Z"
+    "updatedAt": "2026-12-07T01:50:16.838Z"
   },
   {
     "slug": "receipt-app-submission-deadlines",
@@ -126,8 +230,8 @@
     "title": "レシートポイ活は何日前まで？ONE・楽天パシャで見落としやすい投稿期限",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.137Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.839Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/receipt-app-submission-deadlines.png",
@@ -150,7 +254,7 @@
         "id": "昔のきょうのレシートの記事を見たときは"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.137Z"
+    "updatedAt": "2026-12-07T01:50:16.839Z"
   },
   {
     "slug": "direx-payment-methods",
@@ -158,8 +262,8 @@
     "title": "ダイレックスでPayPay・楽天ペイは使える？支払い方法をレジに並ぶ前に確認",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.130Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.832Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/direx-payment-methods.png",
@@ -187,7 +291,7 @@
         "id": "ポイントカードも出したいときは"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.130Z"
+    "updatedAt": "2026-12-07T01:50:16.832Z"
   },
   {
     "slug": "iphone-game-controller-not-working",
@@ -195,8 +299,8 @@
     "title": "iPhoneでゲームコントローラーがつながらない・反応しないときの直し方",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.134Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.835Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "ゲーム",
     "categoryColor": "purple",
     "image": "../thumbnails/iphone-game-controller-not-working.png",
@@ -224,7 +328,7 @@
         "id": "有線でつなぐならケーブルも確認"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.134Z"
+    "updatedAt": "2026-12-07T01:50:16.835Z"
   },
   {
     "slug": "line-premium-block",
@@ -232,8 +336,8 @@
     "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.134Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.836Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-premium-block.png",
@@ -264,7 +368,7 @@
         "id": "無料期間が終わったあとや解除したときは"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.134Z"
+    "updatedAt": "2026-12-07T01:50:16.836Z"
   },
   {
     "slug": "line-scheduled-message-lab-end",
@@ -272,8 +376,8 @@
     "title": "LINEの予約送信、12月9日の無料提供終了でどうなる？設定済みの予約と取消方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-06T07:11:13.134Z",
-    "dateModifiedLabel": "2026-12-06",
+    "dateModified": "2026-12-07T01:50:16.836Z",
+    "dateModifiedLabel": "2026-12-07",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-scheduled-message-lab-end.png",
@@ -300,7 +404,7 @@
         "id": "相手には予約送信と表示される"
       }
     ],
-    "updatedAt": "2026-12-06T07:11:13.134Z"
+    "updatedAt": "2026-12-07T01:50:16.836Z"
   },
   {
     "slug": "timetree-rewards-acorns",
