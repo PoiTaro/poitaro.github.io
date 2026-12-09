@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T01:42:45.186Z",
+  "generatedAt": "2026-12-09T02:02:07.413Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 391,
-  "totalBytes": 127109485,
+  "payloadFileCount": 400,
+  "totalBytes": 127664445,
   "files": [
     {
       "path": ".nojekyll",
@@ -100,8 +100,8 @@
     },
     {
       "path": "articles_html/au-carrier-billing-app-store-winter-2026.html",
-      "bytes": 53752,
-      "sha256": "8a32714158174e8d64164393f5cfceb6fd2cded29d5e3bca39db1a9888b4d8c9"
+      "bytes": 53974,
+      "sha256": "1be822ce9a1ddaf5aad8886594df8f2c5f13d3cc697edafbce0d704b7b965227"
     },
     {
       "path": "articles_html/baito.html",
@@ -111,7 +111,7 @@
     {
       "path": "articles_html/beppu-pokapoka-coupon-paypay.html",
       "bytes": 54861,
-      "sha256": "fc5be519221112f2baabdd3f3480122e208ee0d4d5203b8d7fcebe3ce7538a89"
+      "sha256": "e31f10795296a5fb0aba0e989251db98efb7e46e036c44118418313f449f8431"
     },
     {
       "path": "articles_html/BlackFriday.html",
@@ -151,7 +151,7 @@
     {
       "path": "articles_html/direx-payment-methods.html",
       "bytes": 54946,
-      "sha256": "7451ee15e8655667516a1d03ec81c0d0a29b4af874b3c656a7aa0ec6ab5dd8e5"
+      "sha256": "7bb92c56cbe221362d083d6c5d1b8e8601a38234f767262e04ea1d7ee9d78a94"
     },
     {
       "path": "articles_html/Direx.html",
@@ -192,6 +192,11 @@
       "path": "articles_html/ExpressVPN.html",
       "bytes": 66871,
       "sha256": "cbbb4f22cc87e702b2d5d47cf2125f7fc937016cb81099da71c34d43d29afab3"
+    },
+    {
+      "path": "articles_html/famipay-20-percent-winter-2026-cap.html",
+      "bytes": 54587,
+      "sha256": "1ca0ecb25fce49f5699c76c359ae02d04df5e4910893d96528c4c8a9ec552494"
     },
     {
       "path": "articles_html/fgo.html",
@@ -260,28 +265,33 @@
     },
     {
       "path": "articles_html/iphone-2devices-simless.html",
-      "bytes": 68890,
-      "sha256": "8fe363767ab10e3295e8b2bd7cd998ee3010a79a1ec24484cd0c0840d246cf1a"
+      "bytes": 69093,
+      "sha256": "fc20e13def99fd729793c210ed6452fb5af9b65f1d7b3948d1e77bf09a7dbddd"
     },
     {
       "path": "articles_html/iphone-airplay-not-working.html",
       "bytes": 54091,
-      "sha256": "0d6c0236061ce2efcc4939c305ca69e15cb01d1dd8b000df9d09e2d1248daaf4"
+      "sha256": "b7134b945af233c3c99e9d68c2cfb538a75301e79468f70e2d488cc49dc7af8a"
     },
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "5f4d4e4ec58920e3072f1aa215739f99e66e272147fa5bd22966ec7fa2f5a202"
+      "sha256": "e97197a3d9b9b570facd90b6e2c411689defb481da05fb7d9969dcea2c0426f8"
     },
     {
       "path": "articles_html/iphone-mynumber-card-device-switch.html",
       "bytes": 53458,
-      "sha256": "411f66da9786a5e0fcc42561b12b675c4ac148465550034e4558c92fb40d6925"
+      "sha256": "bf72ca8fa660827cf1fd1d380c7795aaead5b1e487e68336606c96fb1cb973df"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
       "bytes": 61506,
       "sha256": "dfdb53e82c589e64f9e735d7f6bd01c03194fd282caa11aa5d786c4da0e0ce3d"
+    },
+    {
+      "path": "articles_html/iphone-siri-ai-option-not-showing.html",
+      "bytes": 54289,
+      "sha256": "a670ac9e2bed27b5a7686cf2bdb7d4fb7c3fb0d031975cd11fbba7388072ea62"
     },
     {
       "path": "articles_html/iphone-wii-gamecube-2026.html",
@@ -326,7 +336,7 @@
     {
       "path": "articles_html/limited-points-expiry-paypay-rakuten.html",
       "bytes": 54572,
-      "sha256": "294b82a5c71d118e01490c097399db23d21d2add094d83dd9c267193aacc11c1"
+      "sha256": "30952653c52c847458d89ea8ea7ceb238dd26fd5afec0bda1c6d3133c5657c2d"
     },
     {
       "path": "articles_html/line_point_urawaza.html",
@@ -336,17 +346,17 @@
     {
       "path": "articles_html/line-manga-paypay-scratch-winter-2026.html",
       "bytes": 54676,
-      "sha256": "0271cebb416e323226aa1eb0ee57dba510955a8fbc26a2a81c315d7fb63b2c48"
+      "sha256": "bf7ac659d09409a1e154a356013c566990b58c74f70af8b52b22e50d77999fb7"
     },
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 58058,
-      "sha256": "c2f7a3cb487ed17966e9171f2fd80245df5220da6d4a1feb591523409e7acdcb"
+      "sha256": "cc3566dd42907b217f308032d4162b0e2ca9e61d35c433fc3c92159b3fa51f51"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
       "bytes": 54792,
-      "sha256": "42fbe89b543780d1d69f8ea3749fbbd9af8abb20ef5f45b80c4aa92b190d41d2"
+      "sha256": "d9c93a05e3f136f40b63546e01cd750462cf1f169579942ae89b48cc986895b0"
     },
     {
       "path": "articles_html/LINEPoint.html",
@@ -496,7 +506,7 @@
     {
       "path": "articles_html/paypay-refund-point-cancel.html",
       "bytes": 54599,
-      "sha256": "dcaf74ae774cecf8e0c74df5487f4725d0f8fd18ec7432d982b16dfbe69a92d5"
+      "sha256": "1798e320ad00f174a7d58e5cf60180d2ba9472c35214eaabe3154c4baf0e612a"
     },
     {
       "path": "articles_html/paypay-support-local-2026-07.html",
@@ -559,9 +569,14 @@
       "sha256": "3d7c6f9bedda46dbd479abcc0904d76a952a7016686b31265b4a7ff4fad9905d"
     },
     {
+      "path": "articles_html/rakuten-pay-anywhere-coupon-round-six-2026.html",
+      "bytes": 54781,
+      "sha256": "145f51a0c0a8a43623c51636dfab6a12322d608c99ad721933d5bc4408006094"
+    },
+    {
       "path": "articles_html/rakuten-pay-winter-three-stores-2026.html",
-      "bytes": 54314,
-      "sha256": "3227025f0bdcfb8e0aed28f9d6db10a075f5f4a9f87fdde1961dcb2eb72abf61"
+      "bytes": 54571,
+      "sha256": "e18836b638e8852026cc2d825262d653543bca17bc5819c01111a737d239a47f"
     },
     {
       "path": "articles_html/rakuten-spu-guide.html",
@@ -581,7 +596,7 @@
     {
       "path": "articles_html/receipt-app-submission-deadlines.html",
       "bytes": 53734,
-      "sha256": "3de42461b00573c0d24eea4588ae9cb33497d232db6bce233cf74c0f6971e167"
+      "sha256": "41b068551eac74c270d6002aed775bad80bcc61f4d17f8098ee01a73c91725e8"
     },
     {
       "path": "articles_html/ReceiTame.html",
@@ -909,6 +924,11 @@
       "sha256": "2b5a8e490b61774cac843717a60d68281316cb94f943d44ee2cee207a61dcb4c"
     },
     {
+      "path": "images/famipay-20-percent-winter-2026-cap.webp",
+      "bytes": 41742,
+      "sha256": "1add526769e19dfada1af4a4b65546e274840ae426855edc0a49ebcc497ea3b1"
+    },
+    {
       "path": "images/favicon-editorial-book-192-v1.png",
       "bytes": 32775,
       "sha256": "9c55e0f48e304912e21239a1078cc5421c633e1d7d0a7fbdcbd8fb913cf6c0b8"
@@ -997,6 +1017,11 @@
       "path": "images/iphone-mynumber-card-device-switch.webp",
       "bytes": 22354,
       "sha256": "32411f8d73d35488df151e0bcdb6a120557338f873e38fc48627f90360afecdf"
+    },
+    {
+      "path": "images/iphone-siri-ai-option-not-showing.webp",
+      "bytes": 19424,
+      "sha256": "bacf1fbe36bb61c862149f8af9a2b59d9a785577fbac4006b5de7e14443ce927"
     },
     {
       "path": "images/jre_bank_roi_simulation.png",
@@ -1092,6 +1117,11 @@
       "path": "images/paypay-refund-point-cancel.webp",
       "bytes": 21706,
       "sha256": "e848145a4ebb0d2b3e852102406b8038a0bacc19d9d9203d77438e01e073d2c4"
+    },
+    {
+      "path": "images/rakuten-pay-anywhere-coupon-round-six-2026.webp",
+      "bytes": 50420,
+      "sha256": "24c15ec8e57c5940e2f8014d2a4962414c0262a17bca1b8933c3fe3a69537de0"
     },
     {
       "path": "images/rakuten-pay-winter-three-stores-2026.webp",
@@ -1195,8 +1225,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 306806,
-      "sha256": "ac5a840ae80e0ce6f32c2636a9595b626019f8e8777545539f12bc7e3bc4010c"
+      "bytes": 311497,
+      "sha256": "a42e3b36b6d041e9bca4d283dfdfeb0f32c44b0306ab9dcfcfd64b479ed314f6"
     },
     {
       "path": "robots.txt",
@@ -1215,8 +1245,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 29637,
-      "sha256": "716339c1bcad27c30d3870f2662a5441400ded3cccdc90083396cb98f3b09640"
+      "bytes": 30304,
+      "sha256": "05d329a03166300aaad06451b3374c8a060faf5a151e04f7c0da32ebfc55a48d"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1369,6 +1399,11 @@
       "sha256": "7d968f717eb5999d1590fa57700a674aef26e752798eaa5f2f1258e50cdec11d"
     },
     {
+      "path": "thumbnails/famipay-20-percent-winter-2026-cap.png",
+      "bytes": 83828,
+      "sha256": "7264a0bc30aceae98be379db3ad01ffa1053e2b849d7f185b06f046148597f2b"
+    },
+    {
       "path": "thumbnails/fgo.png",
       "bytes": 108601,
       "sha256": "5f095c4ba2d37982a9de7511187e9acd8782a1d390465ff94fb9659177a163bf"
@@ -1457,6 +1492,11 @@
       "path": "thumbnails/iPhone-PS2-Emulator.png",
       "bytes": 101255,
       "sha256": "a99a7f002d56d09a490b2e4d11a116fc0721dfa40c8e14568e31f7e6454f4d9a"
+    },
+    {
+      "path": "thumbnails/iphone-siri-ai-option-not-showing.png",
+      "bytes": 87469,
+      "sha256": "0441d2dd26931e711d9d6a2b5e7158527caa1cb0b02ddac6906d1c3e1eb4c01f"
     },
     {
       "path": "thumbnails/iphone-wii-gamecube-2026.png",
@@ -1752,6 +1792,11 @@
       "path": "thumbnails/Raku.png",
       "bytes": 108136,
       "sha256": "b43cc107a5db23f0090ffd992127ccc2ac5808a5e4885a190b8bd76730a16f7d"
+    },
+    {
+      "path": "thumbnails/rakuten-pay-anywhere-coupon-round-six-2026.png",
+      "bytes": 102380,
+      "sha256": "88efc62dff770e63ec4cdba84f9bb35a2cc06c9703dd7561b632c04db80ffa9f"
     },
     {
       "path": "thumbnails/rakuten-pay-winter-three-stores-2026.png",
