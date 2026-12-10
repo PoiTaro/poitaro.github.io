@@ -49,13 +49,121 @@
     "updatedAt": "2026-09-04T04:02:12.115Z"
   },
   {
+    "slug": "amazon-dpoint-first-link-december-2026",
+    "url": "articles_html/amazon-dpoint-first-link-december-2026.html",
+    "title": "Amazonのdポイント連携は買い物なしでも対象？12月26日までの10ポイントと抽選",
+    "date": "2026-12-10",
+    "datePublished": "2026-12-09T15:00:00.000Z",
+    "dateModified": "2026-12-10T01:46:03.917Z",
+    "dateModifiedLabel": "2026-12-10",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/amazon-dpoint-first-link-december-2026.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/amazon-dpoint-first-link-december-2026.png",
+    "ogImage": "https://poitaro.com/thumbnails/amazon-dpoint-first-link-december-2026.png",
+    "description": "Amazonで初めてdアカウントを連携する人向け。買い物なしで参加できる条件、エントリーの順番、通常の5,000円条件との違いを解説。",
+    "tags": [
+      "Amazon",
+      "dポイント",
+      "キャンペーン",
+      "ポイ活"
+    ],
+    "toc": [
+      {
+        "text": "5,000円の買い物は必要？",
+        "id": "5000円の買い物は必要"
+      },
+      {
+        "text": "エントリーと連携、どっちが先？",
+        "id": "エントリーと連携どっちが先"
+      },
+      {
+        "text": "10ポイントがすぐ表示されなくても大丈夫",
+        "id": "10ポイントがすぐ表示されなくても大丈夫"
+      }
+    ],
+    "updatedAt": "2026-12-10T01:46:03.917Z"
+  },
+  {
+    "slug": "iphone-unknown-calls-voicemail",
+    "url": "articles_html/iphone-unknown-calls-voicemail.html",
+    "title": "iPhoneで知らない番号がすぐ留守電になる？着信音を鳴らす設定と履歴の見方",
+    "date": "2026-12-10",
+    "datePublished": "2026-12-09T15:00:00.000Z",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
+    "category": "iPhone活用術",
+    "categoryColor": "blue",
+    "image": "../thumbnails/iphone-unknown-calls-voicemail.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/iphone-unknown-calls-voicemail.png",
+    "ogImage": "https://poitaro.com/thumbnails/iphone-unknown-calls-voicemail.png",
+    "description": "iOS 27のiPhoneで、登録していない番号だけ着信音が鳴らないときに見る設定。「消音」「通話の理由を尋ねる」と履歴の見方を解説。",
+    "tags": [
+      "iPhone",
+      "着信",
+      "留守番電話",
+      "iOS 27"
+    ],
+    "toc": [
+      {
+        "text": "「理由を尋ねる」と「消音」はどう違う？",
+        "id": "理由を尋ねると消音はどう違う"
+      },
+      {
+        "text": "不在着信が見当たらないときは「不明な発信者」を見る",
+        "id": "不在着信が見当たらないときは不明な発信者を見る"
+      },
+      {
+        "text": "連絡先の相手まで鳴らないなら、別の設定を確認",
+        "id": "連絡先の相手まで鳴らないなら別の設定を確認"
+      }
+    ],
+    "updatedAt": "2026-12-10T01:46:03.922Z"
+  },
+  {
+    "slug": "lawson-dpoint-777-winter-2026",
+    "url": "articles_html/lawson-dpoint-777-winter-2026.html",
+    "title": "ローソンのdポイント777倍はd払い必須？税抜200円とカード提示の条件",
+    "date": "2026-12-10",
+    "datePublished": "2026-12-09T15:00:00.000Z",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
+    "category": "ポイ活",
+    "categoryColor": "green",
+    "image": "../thumbnails/lawson-dpoint-777-winter-2026.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/lawson-dpoint-777-winter-2026.png",
+    "ogImage": "https://poitaro.com/thumbnails/lawson-dpoint-777-winter-2026.png",
+    "description": "ローソンのdポイント抽選はd払いなしでも参加可能。税抜200円、カード提示、777倍の計算や年明けの第2弾を整理。",
+    "tags": [
+      "ローソン",
+      "dポイント",
+      "d払い",
+      "キャンペーン"
+    ],
+    "toc": [
+      {
+        "text": "レジでは「カードを見せる」が先",
+        "id": "レジではカードを見せるが先"
+      },
+      {
+        "text": "「777倍」がかかるのは、買い物代ではなく通常ポイント",
+        "id": "777倍がかかるのは買い物代ではなく通常ポイント"
+      },
+      {
+        "text": "12月に1回エントリーすれば、1月・2月も使える",
+        "id": "12月に1回エントリーすれば1月2月も使える"
+      }
+    ],
+    "updatedAt": "2026-12-10T01:46:03.922Z"
+  },
+  {
     "slug": "famipay-20-percent-winter-2026-cap",
     "url": "articles_html/famipay-20-percent-winter-2026-cap.html",
     "title": "ファミペイ20％還元は残高払いでも対象？翌月払い1円と上限の見方",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.942Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.919Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/famipay-20-percent-winter-2026-cap.png",
@@ -82,7 +190,7 @@
         "id": "suicaチャージや請求書払いは対象外"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.942Z"
+    "updatedAt": "2026-12-10T01:46:03.919Z"
   },
   {
     "slug": "iphone-siri-ai-option-not-showing",
@@ -90,8 +198,8 @@
     "title": "iPhoneに「Siri AI（ベータ版）を試す」が出ない？対応機種と言語の確認順",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "iPhone活用術",
     "categoryColor": "blue",
     "image": "../thumbnails/iphone-siri-ai-option-not-showing.png",
@@ -118,7 +226,7 @@
         "id": "設定siriから試す"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "rakuten-pay-anywhere-coupon-round-six-2026",
@@ -126,8 +234,8 @@
     "title": "楽天ペイの全国どこでもクーポンが出ない？第5弾・第6弾はいつから使える？",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.949Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.925Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/rakuten-pay-anywhere-coupon-round-six-2026.png",
@@ -154,7 +262,7 @@
         "id": "500円は何回かの合計ではなく1会計"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.949Z"
+    "updatedAt": "2026-12-10T01:46:03.925Z"
   },
   {
     "slug": "au-carrier-billing-app-store-winter-2026",
@@ -162,8 +270,8 @@
     "title": "App Storeのauかんたん決済でPontaがもらえる？100円・2,000円の条件",
     "date": "2026-12-08",
     "datePublished": "2026-12-07T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.941Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.918Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/au-carrier-billing-app-store-winter-2026.png",
@@ -187,7 +295,7 @@
         "id": "iphoneとandroidで選ぶ支払い方法"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.941Z"
+    "updatedAt": "2026-12-10T01:46:03.918Z"
   },
   {
     "slug": "beppu-pokapoka-coupon-paypay",
@@ -195,8 +303,8 @@
     "title": "べっぷぽかぽかクーポンがPayPayで使えない？専用券・共通券と残高の確認",
     "date": "2026-12-08",
     "datePublished": "2026-12-07T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.941Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.918Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/beppu-pokapoka-coupon-paypay.png",
@@ -223,7 +331,7 @@
         "id": "使えるのは12月31日の2359まで"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.941Z"
+    "updatedAt": "2026-12-10T01:46:03.918Z"
   },
   {
     "slug": "line-manga-paypay-scratch-winter-2026",
@@ -231,8 +339,8 @@
     "title": "LINEマンガのPayPayスクラッチが出ない？コインを買う場所と200円の条件",
     "date": "2026-12-08",
     "datePublished": "2026-12-07T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/line-manga-paypay-scratch-winter-2026.png",
@@ -259,7 +367,7 @@
         "id": "購入期限とくじを削る期限は別"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "iphone-mynumber-card-device-switch",
@@ -267,8 +375,8 @@
     "title": "iPhoneのマイナンバーカードは機種変更で引き継げる？旧端末と新端末でやること",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "iPhone活用術",
     "categoryColor": "blue",
     "image": "../thumbnails/iphone-mynumber-card-device-switch.png",
@@ -291,7 +399,7 @@
         "id": "新しいiphoneで用意するもの"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "limited-points-expiry-paypay-rakuten",
@@ -299,8 +407,8 @@
     "title": "PayPay・楽天の期間限定ポイントはいつ失効？有効期限と使える先の確認方法",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/limited-points-expiry-paypay-rakuten.png",
@@ -327,7 +435,7 @@
         "id": "期限が近いときは合計より先に使い道を確認"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "rakuten-pay-winter-three-stores-2026",
@@ -335,8 +443,8 @@
     "title": "楽天ペイの冬キャンペーン「3店舗で1万ポイント」は全員？500円と店舗数の数え方",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.949Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.925Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/rakuten-pay-winter-three-stores-2026.png",
@@ -363,7 +471,7 @@
         "id": "デビューボーナスとは別のキャンペーン"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.949Z"
+    "updatedAt": "2026-12-10T01:46:03.925Z"
   },
   {
     "slug": "iphone-airplay-not-working",
@@ -371,8 +479,8 @@
     "title": "iPhoneのAirPlayができないときは？テレビが出ない・動画だけ映らない場合の確認順",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "iPhone活用術",
     "categoryColor": "blue",
     "image": "../thumbnails/iphone-airplay-not-working.png",
@@ -399,7 +507,7 @@
         "id": "音だけ出ない場合"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "paypay-refund-point-cancel",
@@ -407,8 +515,8 @@
     "title": "PayPayで返金されたのに「ポイント付与取消」？残高と取引履歴の見分け方",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.949Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.924Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/paypay-refund-point-cancel.png",
@@ -435,7 +543,7 @@
         "id": "付与取消は支払いに使ったポイントとは別"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.949Z"
+    "updatedAt": "2026-12-10T01:46:03.924Z"
   },
   {
     "slug": "receipt-app-submission-deadlines",
@@ -443,8 +551,8 @@
     "title": "レシートポイ活は何日前まで？ONE・楽天パシャで見落としやすい投稿期限",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.949Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.925Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/receipt-app-submission-deadlines.png",
@@ -467,7 +575,7 @@
         "id": "昔のきょうのレシートの記事を見たときは"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.949Z"
+    "updatedAt": "2026-12-10T01:46:03.925Z"
   },
   {
     "slug": "direx-payment-methods",
@@ -475,8 +583,8 @@
     "title": "ダイレックスでPayPay・楽天ペイは使える？支払い方法をレジに並ぶ前に確認",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.942Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.918Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ポイ活",
     "categoryColor": "green",
     "image": "../thumbnails/direx-payment-methods.png",
@@ -504,7 +612,7 @@
         "id": "ポイントカードも出したいときは"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.942Z"
+    "updatedAt": "2026-12-10T01:46:03.918Z"
   },
   {
     "slug": "iphone-game-controller-not-working",
@@ -512,8 +620,8 @@
     "title": "iPhoneでゲームコントローラーがつながらない・反応しないときの直し方",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "ゲーム",
     "categoryColor": "purple",
     "image": "../thumbnails/iphone-game-controller-not-working.png",
@@ -541,7 +649,7 @@
         "id": "有線でつなぐならケーブルも確認"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "line-premium-block",
@@ -549,8 +657,8 @@
     "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-09T07:03:03.946Z",
-    "dateModifiedLabel": "2026-12-09",
+    "dateModified": "2026-12-10T01:46:03.922Z",
+    "dateModifiedLabel": "2026-12-10",
     "category": "アプリ",
     "categoryColor": "blue",
     "image": "../thumbnails/line-premium-block.png",
@@ -581,7 +689,7 @@
         "id": "無料期間が終わったあとや解除したときは"
       }
     ],
-    "updatedAt": "2026-12-09T07:03:03.946Z"
+    "updatedAt": "2026-12-10T01:46:03.922Z"
   },
   {
     "slug": "line-scheduled-message-lab-end",
