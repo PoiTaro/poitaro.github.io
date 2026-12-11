@@ -50,6 +50,8 @@ tags: ["iPhone", "ライフハック", "節約", "2台持ち"]
 
 ![iphone-2devices-simless_img1.png](../images/iphone-2devices-simless_img1.png)
 
+SIMを使っているメイン機で、5Gが表示されるのにネットが不安定なら、[Wi-Fiを切ってLTEと比べる確認手順](./iphone-5g-connected-no-internet.html)を先に試すと、回線とアプリのどちらを調べるか決めやすくなります。
+
 ## SIMなしiPhone（Wi-Fi運用）で「できること」リスト
 
 「SIMがないと電話できないじゃん」と思われがちですが、今の時代、電話回線を使う機会はどれくらいあるでしょうか？
