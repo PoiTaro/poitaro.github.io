@@ -40,3 +40,5 @@ tags: ["ダイレックス","PayPay","楽天ペイ","楽天Edy","支払い方法
 PayPayで支払った買い物を返品したときは、[PayPayの返金とポイント付与取消の違い](./paypay-refund-point-cancel.html)も参考にしてください。
 
 楽天ペイの年末企画については、[冬の3店舗キャンペーンの対象条件と店舗の数え方](./rakuten-pay-winter-three-stores-2026.html)を整理しています。
+
+2026年12月31日までの[パンパースの楽天ポイント還元](./pampers-rakuten-winter-cashback-2026.html)では、対象のダイレックスで楽天ペイのコード決済が条件です。楽天Edyや、対象外の支店での支払いとは区別してください。
