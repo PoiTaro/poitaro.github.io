@@ -28,3 +28,5 @@ tags: ["ahamo","eSIM","iPhone"]
 新しいiPhoneで回線が開通すると、元のSIMでは同じ番号が使えなくなります。開通後は、新しいiPhoneでWi-Fiを切ってWebページを開き、デュアルSIMならデータ通信がahamoの回線になっていることも確認します。電話とSMSも新しい端末で使えることを見てから、旧端末の初期化へ進みましょう。
 
 逆に、新しいiPhoneで既に番号が使えていてデータ通信だけうまくいかないなら、再発行の前に[5G表示なのにネットが使えないときの切り分け](./iphone-5g-connected-no-internet.html)を試す方が近道です。
+
+機種変更の前後で写真が本体の容量を圧迫しているなら、[iPhoneとiCloudの空き容量を分けて確認する手順](./iphone-storage-full-icloud-photos-optimize.html)も参考にしてください。
