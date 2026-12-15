@@ -1,7 +1,7 @@
 ---
 title: "ダイレックスEdyカードのポイントは何が貯まる？発行手数料とチャージ・支払いを解説"
 date: "2025-09-05"
-dateModified: "2026-12-15T16:07:00+09:00"
+dateModified: "2026-12-15T07:07:00Z"
 image: "https://poitaro.com/blog/thumbnails/EdyCard.png"
 category: "ダイレックス,ポイ活,楽天Edy"
 categoryColor: ""
