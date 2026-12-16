@@ -176,3 +176,5 @@ iPhoneは、数年前のモデルであっても、その処理能力は非常�
 機種変更で古い端末を手放す予定なら、[Appleウォレットのマイナンバーカードを新しいiPhoneで使う手順](./iphone-mynumber-card-device-switch.html)も確認しておきましょう。
 
 古い端末と新しい端末でSiriの表示が違うなら、[Siri AIの対応機種と設定の確認順](./iphone-siri-ai-option-not-showing.html)も参考にしてください。
+
+別の人のiPhoneに写真を送る場合は、[連絡先にいない相手にAirDropで送る手順](./iphone-airdrop-code-not-showing.html)も参考にしてください。
