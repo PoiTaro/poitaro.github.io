@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T01:39:22.864Z",
+  "generatedAt": "2026-12-18T01:16:43.485Z",
   "source": "poitaro-maximize-working",
   "productionTouched": false,
   "excludedLegacyFiles": [
     "articles_html/recommended-point-sites.html"
   ],
-  "payloadFileCount": 472,
-  "totalBytes": 132274215,
+  "payloadFileCount": 481,
+  "totalBytes": 132803291,
   "files": [
     {
       "path": ".nojekyll",
@@ -71,7 +71,7 @@
     {
       "path": "articles_html/ahamo-iphone-esim-quick-transfer-not-showing.html",
       "bytes": 54495,
-      "sha256": "7e344f0e9f4024cd48a0bf6e2437b25011d75be42dc5225a33455e5afa2a4cf7"
+      "sha256": "3ad3c064f0b19be37b18423e2c01b988015691dc8d178a7d689c8bfbfc376609"
     },
     {
       "path": "articles_html/ai-job-student.html",
@@ -91,7 +91,7 @@
     {
       "path": "articles_html/amazon-dpoint-first-link-december-2026.html",
       "bytes": 54657,
-      "sha256": "caf4afe775aa00f508df2bcf325b518fca6a8a8a4342beaac1a30e586ddc6ba7"
+      "sha256": "6b33dc29fb8cfcfa51fc9dea2112832088a8b87c947cbb17c8649f3634f33a1b"
     },
     {
       "path": "articles_html/amazon.html",
@@ -111,7 +111,7 @@
     {
       "path": "articles_html/au-carrier-billing-app-store-winter-2026.html",
       "bytes": 53974,
-      "sha256": "49d87e34150b30a3ad182e104633388c85c927fa6c2d1249faa735e81e4007f0"
+      "sha256": "515b9504449ed061f6a8acce0a91b031b82bfbb7ad936f7e1afcdae7afdbb38b"
     },
     {
       "path": "articles_html/baito.html",
@@ -161,7 +161,7 @@
     {
       "path": "articles_html/direx-payment-methods.html",
       "bytes": 55248,
-      "sha256": "91b5296950c8b44dbafe412198d1bb418f35a7d105813c2697bb87dce60273d2"
+      "sha256": "a62a421d85d3db0fc4b8b2861913225fc3aa37581495277adef68babeef1ee65"
     },
     {
       "path": "articles_html/Direx.html",
@@ -186,17 +186,17 @@
     {
       "path": "articles_html/dpay-gift-code-lottery-winter-2026.html",
       "bytes": 53382,
-      "sha256": "21370a99e532ed8872d6b4da5b95eb22e014b734d53ed8d21d105e1ee9bf9e50"
+      "sha256": "2166c7d41f6865a08494ad1c1352982eed4cb595bc75bd670e3a4e4582ab91ea"
     },
     {
       "path": "articles_html/dpay-otoku-tab-tap-lottery.html",
       "bytes": 52394,
-      "sha256": "1010c5388b2ae2fc6a272ffb0c90672d145c3fec5e316193f180ab413c5a6d49"
+      "sha256": "60f7b06a09ff6610eeb61434b5db5a32112a362ec2685c377a901f2b74c0a0ea"
     },
     {
       "path": "articles_html/dpay-otoshidama-message-card-2027.html",
       "bytes": 53697,
-      "sha256": "f3ff7693be23ad43ad4de6f516b9a89260e6480e279412b04ec4ca01603bb064"
+      "sha256": "74ca58fa46f9329a4b0d3dc6893ffa09378e181147c4f10f83b69a0859099e0c"
     },
     {
       "path": "articles_html/Dpay.html",
@@ -221,7 +221,7 @@
     {
       "path": "articles_html/famipay-20-percent-winter-2026-cap.html",
       "bytes": 54915,
-      "sha256": "257ca1a2a4a9beaa9b71dfb20a8163148b07d5cc016513d9b435ab5989d7a1d8"
+      "sha256": "520d316363406f853543b7096a02ab5b0346692344a3ad79649fa4cc302cd3f2"
     },
     {
       "path": "articles_html/fgo.html",
@@ -296,32 +296,37 @@
     {
       "path": "articles_html/iphone-5g-connected-no-internet.html",
       "bytes": 55307,
-      "sha256": "2aed58f71c6e6f6574e2da59e37c47546518c738b21fa599d5511a0eb4f94a8b"
+      "sha256": "0b693f273033516c2f9f8db19ec16439cc1f0da0bf57a54c85977b771bc374d2"
     },
     {
       "path": "articles_html/iphone-airdrop-code-not-showing.html",
-      "bytes": 52505,
-      "sha256": "a937969dc877960a2ec747f59b12bc780cdf563b2dce918aea8dcf9b4696d882"
+      "bytes": 52717,
+      "sha256": "ff3128977851cc4119530544a23c072472219ae8f973106869cd84c25bae78ec"
     },
     {
       "path": "articles_html/iphone-airplay-not-working.html",
       "bytes": 54091,
-      "sha256": "12dfdec8ac1fd6ab1bc868c86e326f3f31d1d44e32de33d679ff5f7cd38abe60"
+      "sha256": "fcf81a80cbe6418e8f585d2f98334219552aefc4e63d75cda53ae21f22fa53c5"
     },
     {
       "path": "articles_html/iphone-game-controller-not-working.html",
       "bytes": 54788,
-      "sha256": "5e4299ceb830c1465db6b8539f20c5d4fc7cbef11522986d774677cf111ee281"
+      "sha256": "1baacb4d5201e7fc4c1c944416f63c7294a2077be6cc8da564f0fe4a7cd5185f"
     },
     {
       "path": "articles_html/iphone-mynumber-card-device-switch.html",
       "bytes": 53458,
-      "sha256": "106108117101a83db4ec2c4829122bbff3d2644cc6e2f67fa48dbe86e6562f26"
+      "sha256": "297a850d4288d418e3b7e34c0adbe8633751bba2c56e1207d3611c46f91d548a"
     },
     {
       "path": "articles_html/iphone-offline-map-walking-apple-google.html",
       "bytes": 54622,
-      "sha256": "328e1af770b900fcdbeaeae4994b0f27daaf4aeac5ca3936fbe13e1acc9cdff2"
+      "sha256": "b67cbaed46494aa4009dc710257ed215ab3a72c6c247d5ffffdb08693f37cce7"
+    },
+    {
+      "path": "articles_html/iphone-photo-location-remove-share.html",
+      "bytes": 54383,
+      "sha256": "5ebf1c7c86228c5ae6f348cd3fbf789e26e60e1717eeec8ca8665063c2fce806"
     },
     {
       "path": "articles_html/iPhone-PS2-Emulator.html",
@@ -331,22 +336,22 @@
     {
       "path": "articles_html/iphone-siri-ai-option-not-showing.html",
       "bytes": 54536,
-      "sha256": "f16ca4b3424848b0d45e82c6eeb809be353a049c77c4a5db3862f834358cb0b5"
+      "sha256": "2ed6fc0160b3e9f05fd93f5999b61f414acb0f233a67e2b7a17d7553c028fbe0"
     },
     {
       "path": "articles_html/iphone-sms-code-unknown-senders-filter.html",
       "bytes": 53506,
-      "sha256": "ca4582c5504ed3cb9f757233f26e3f3cc1f9ef459390ec5dd579e56ad56bb886"
+      "sha256": "7dbe5c01cb43fd6711ae27aaabe28d9de24ebbb6369ca2ff0525d5f959069fe2"
     },
     {
       "path": "articles_html/iphone-storage-full-icloud-photos-optimize.html",
       "bytes": 54713,
-      "sha256": "1db97180a3d42c5c8f88847e78a78a57c82e326a6649b9f8e61a6abb288b7be0"
+      "sha256": "3a65953f5f465ed779a702c687c86b4667fd136a241c344716efab49ab35f503"
     },
     {
       "path": "articles_html/iphone-unknown-calls-voicemail.html",
       "bytes": 55118,
-      "sha256": "d38b51f2f1a7c1a0addd4f8083e244825737370ab4a7093ea64c0c61d47e9c1c"
+      "sha256": "15e0c9c085365fa0ec5f2680a492821cfc990e78f309e481c1f14259ef6bc58f"
     },
     {
       "path": "articles_html/iphone-wii-gamecube-2026.html",
@@ -357,6 +362,11 @@
       "path": "articles_html/items.html",
       "bytes": 69980,
       "sha256": "f4ed92f35a703e9b83e2fdd9e22148a3e9b8bc8a5c494fe734b799e2899da535"
+    },
+    {
+      "path": "articles_html/joshin-dpoint-five-times-150-points.html",
+      "bytes": 54941,
+      "sha256": "f93980e2aead634f7127276925f62dd8b512acefaf0b221b4a942e6cd50c0e48"
     },
     {
       "path": "articles_html/JQ.html",
@@ -385,8 +395,8 @@
     },
     {
       "path": "articles_html/ksdenki-online-paypay-point-up.html",
-      "bytes": 52412,
-      "sha256": "d1bb173388f4754789a70fd9e7013c8d3d04d3a6707cd3d5504198df884726f3"
+      "bytes": 52693,
+      "sha256": "4d06c40d05faea839fa0cd1d625f639a1a29b69526449ae0d1cbe783c54adf5e"
     },
     {
       "path": "articles_html/Kurashiru.html",
@@ -396,12 +406,12 @@
     {
       "path": "articles_html/lawson-dpoint-777-winter-2026.html",
       "bytes": 55813,
-      "sha256": "44d7e9315ba703d28eff805241b44db4794b8fe8eda2cbb00f4c93234b5f1414"
+      "sha256": "399d87969f3fdb583696a46c162fa163eaa81c86214a463da04196b724bb62e2"
     },
     {
       "path": "articles_html/limited-points-expiry-paypay-rakuten.html",
-      "bytes": 54572,
-      "sha256": "0407827a82cba1ae86495b2cab45d4ac75386ac427c86bda65d0211cf171c560"
+      "bytes": 54777,
+      "sha256": "c0ea352aab9edc73ace20f88a67b4be7db773472a36e60e64368a51157f71a2f"
     },
     {
       "path": "articles_html/line_point_urawaza.html",
@@ -411,17 +421,17 @@
     {
       "path": "articles_html/line-gift-christmas-coupon-timing-2026.html",
       "bytes": 53734,
-      "sha256": "bc9aab3ff5070ebf7fdbbfa01415cc688132be178101150f1f76cc752c416d2e"
+      "sha256": "8c825a2e5cf5ef9516befa9d9536ee0a45b5de588509157c119e884972f35628"
     },
     {
       "path": "articles_html/line-manga-paypay-scratch-winter-2026.html",
       "bytes": 54676,
-      "sha256": "dbe3642b52754ee3a27f435c17cc7f32fcee761c8edf5d391a3aacff3d28d00c"
+      "sha256": "6c18a7ed2087a4f87c40e3dfba988fe571c6b64f797fac7f1304c04b0a5810a2"
     },
     {
       "path": "articles_html/line-premium-block.html",
       "bytes": 58058,
-      "sha256": "279f681d497e1979cc213202b3eff5e6b405425ee5c1c8f374914f24c8be06f5"
+      "sha256": "ce180e9223733dc055eff0165749ca255caeac94dc81ef6d8fb6b679488cc7c2"
     },
     {
       "path": "articles_html/line-scheduled-message-lab-end.html",
@@ -486,7 +496,7 @@
     {
       "path": "articles_html/matsuya-dpay-weekend-20-percent-800.html",
       "bytes": 53264,
-      "sha256": "fe02ebabdd24c6765463772739a260aa505122823285f8627a83143830f5cb98"
+      "sha256": "0e2a4d830d70fbbff0a451be374372fd1c88418debcb9aee283d94ed46b46130"
     },
     {
       "path": "articles_html/Minecraft.html",
@@ -546,7 +556,7 @@
     {
       "path": "articles_html/pampers-rakuten-winter-cashback-2026.html",
       "bytes": 53867,
-      "sha256": "e4fcaf9e8f61ec64701ab13844a3afa2d3ece447974b2c559047e6f96c08376b"
+      "sha256": "bd2d6d59b19bea0bed3583f64b6943431bac4f5f57b66cd10221127ff27f83a3"
     },
     {
       "path": "articles_html/pasmo.html",
@@ -571,12 +581,12 @@
     {
       "path": "articles_html/paypay-asahikasei-20-coupon-total.html",
       "bytes": 52623,
-      "sha256": "5d4f464f7f614cbd6f3fed83465f0c0adff3815fffbc8c9b95ce247e4cba1458"
+      "sha256": "32bd11e584c13e40440f04616900e10987cdf115cd84192ddfdadd29d08e77b2"
     },
     {
       "path": "articles_html/paypay-credit-payment-priority-100-coupon.html",
       "bytes": 53049,
-      "sha256": "5ceb137b1b3c3cc7ab3594bed57d78ef21efdf8104cc57f333960f55c2a05fc5"
+      "sha256": "f453970508b110b231979916af8a9d31ddba6289e05da499bec670cb1a3c14cf"
     },
     {
       "path": "articles_html/paypay-credit-referral-2026-07.html",
@@ -586,7 +596,7 @@
     {
       "path": "articles_html/paypay-gift-first-100-points-december-2026.html",
       "bytes": 52880,
-      "sha256": "ec292795c5efede13cb1d00753d36f97ecd700109e6a8ae20eba47dc2d3c2b31"
+      "sha256": "df957284f1b4a83838f312e3d698e1e0ed0350cc2025f43abb844e63b26f0c3c"
     },
     {
       "path": "articles_html/PayPay-Gold-Loss.html",
@@ -601,12 +611,12 @@
     {
       "path": "articles_html/paypay-push-coupon-200-january-2027.html",
       "bytes": 53619,
-      "sha256": "bd6d669040cd2635173dcf2081cc10031ca35eb8f60711b45abaa9e769b25efc"
+      "sha256": "3e17892575080bcbd8e75b481e9369afafa66785cdef75ab6ba87b8f447e5c7f"
     },
     {
       "path": "articles_html/paypay-refund-point-cancel.html",
       "bytes": 54599,
-      "sha256": "e78972bbbecc8e9a1ceec72eb215e530586cd74e35879cf87ce50019f144c12c"
+      "sha256": "eac16396ddadd4778e4f946a8160780ebc12caa1f5fe9f345f01a589bed8ce64"
     },
     {
       "path": "articles_html/paypay-support-local-2026-07.html",
@@ -671,22 +681,22 @@
     {
       "path": "articles_html/rakuten-pay-anywhere-coupon-round-six-2026.html",
       "bytes": 54781,
-      "sha256": "d271ae583a058f25ff7ce075306f2dc703494c97442ff5be75b5e95da5e24155"
+      "sha256": "f58d799d99f20ca798a00e5d4969903e95d615d58b3ac25cf3987269f923fc9b"
     },
     {
       "path": "articles_html/rakuten-pay-pointcard-double-cash.html",
       "bytes": 53002,
-      "sha256": "611053f0183aa09150f10fd3145907543e7dc74a57ba337099e25a3b62db0607"
+      "sha256": "f77f1fae1d23a90adc9b7852b77dcb1b95db91bdb9a176025b6e2ffdf6efb4c3"
     },
     {
       "path": "articles_html/rakuten-pay-u25-first-payment-cap.html",
       "bytes": 52851,
-      "sha256": "3754ccfaceda3b30eedfafbdd925f21340bacf01f4a82b649152cedde3015b87"
+      "sha256": "f18b6773f0930280b2548b8f77fcacb3d387511e6dd8c15c41706fb9f4131113"
     },
     {
       "path": "articles_html/rakuten-pay-winter-three-stores-2026.html",
       "bytes": 55037,
-      "sha256": "c01dbe1c96eeea39394a651ca267c137584be998e5cbae42b7c27bb45d762ccf"
+      "sha256": "708fea0865ff6f47b1495046a04025e1d8e1bb5f6c4e5934e600e372d720d1de"
     },
     {
       "path": "articles_html/rakuten-spu-guide.html",
@@ -706,7 +716,7 @@
     {
       "path": "articles_html/receipt-app-submission-deadlines.html",
       "bytes": 53734,
-      "sha256": "4eea21b0f2f917a2e27f406854fef03f7e4cf0e65117acb0a058e47ea5015171"
+      "sha256": "23a0c421512caf876b3648010e133b678a783dc79ead2e66527699e4d106aa80"
     },
     {
       "path": "articles_html/ReceiTame.html",
@@ -736,7 +746,7 @@
     {
       "path": "articles_html/seven-softbank-super-paypay-coupon.html",
       "bytes": 54559,
-      "sha256": "4e66f88a2fda12386e5c8fe5e0f9f854bef3976dc90e64754fd20dba8407bf41"
+      "sha256": "9b89bf4c3ffa138ebdd328013a23c6f9fa687dbad9d1d7c290f2b21d65949386"
     },
     {
       "path": "articles_html/shein-smartphone-free-2026.html",
@@ -811,7 +821,7 @@
     {
       "path": "articles_html/teppay-20-percent-december-2026.html",
       "bytes": 53904,
-      "sha256": "e254f084d9167d99f5bdb342a0dd1b16b0bc44902cc566a62d8942b3b4a63e86"
+      "sha256": "d0187aa802604fa4c7b8d38cd52775d2ca8f7829af638f361b77aaa97e018e1e"
     },
     {
       "path": "articles_html/timetree-rewards-acorns.html",
@@ -892,6 +902,11 @@
       "path": "articles_html/Yafuoku.html",
       "bytes": 69089,
       "sha256": "f1e8ec5b66126ab5ee648c89a5ff456a40ce8c35bb882d778a06acab8a6a5dec"
+    },
+    {
+      "path": "articles_html/yahoo-paypay-festival-bonus-order-total.html",
+      "bytes": 55401,
+      "sha256": "3c8f47c76a79b6742c1b489d41526cb6626bd7f4103277f2ab30380c913828d1"
     },
     {
       "path": "articles_html/zoomcss.html",
@@ -1179,6 +1194,11 @@
       "sha256": "a70455a594f323d797553d14111da1330ec22240735541a9c8ca9d1daa3c959d"
     },
     {
+      "path": "images/iphone-photo-location-remove-share.webp",
+      "bytes": 18330,
+      "sha256": "383c1c7532b8744d20c5770f7c7515ac74229da86733c17a2d03adb3b5a754e7"
+    },
+    {
       "path": "images/iphone-siri-ai-option-not-showing.webp",
       "bytes": 19424,
       "sha256": "bacf1fbe36bb61c862149f8af9a2b59d9a785577fbac4006b5de7e14443ce927"
@@ -1197,6 +1217,11 @@
       "path": "images/iphone-unknown-calls-voicemail.webp",
       "bytes": 52298,
       "sha256": "432a9a36ec614018f7bf92bfac29d9e75415159eb18a3fe44b5518a1aabbfdc8"
+    },
+    {
+      "path": "images/joshin-dpoint-five-times-150-points.webp",
+      "bytes": 18738,
+      "sha256": "7d9573e269438da9ad666cdc2f8c7526fd86c05d1e08e10e5ab1e21e9f54b67e"
     },
     {
       "path": "images/jre_bank_roi_simulation.png",
@@ -1444,6 +1469,11 @@
       "sha256": "e4cfcf4807e4caa4c46108508706f99d2ffaf57848382f0814c6fe71bc691b12"
     },
     {
+      "path": "images/yahoo-paypay-festival-bonus-order-total.webp",
+      "bytes": 24538,
+      "sha256": "30d896e1e1d0c47553cc570c995215dcd48670c5c8c3f2258ecc3a13b12f43f7"
+    },
+    {
       "path": "images/yahuoku_poikatsu_strongest_img1.PNG",
       "bytes": 4378194,
       "sha256": "0aa9d236f4c1afdc5a01d7b4133d1a9ff6a693ce47df71302dc4ea4e66ae8e48"
@@ -1465,8 +1495,8 @@
     },
     {
       "path": "posts.json",
-      "bytes": 346671,
-      "sha256": "01b76c5a50b65215b9baa85c9bc2ec5b36d91f03771deb816f13d61f0a237bd6"
+      "bytes": 351369,
+      "sha256": "de356b05dd66880317f4738950e6dc0e84787c9a12a0197f17237bfae78d4ac0"
     },
     {
       "path": "robots.txt",
@@ -1485,8 +1515,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 35604,
-      "sha256": "9a8af25aa6e42c9b1d889243b1c4b877b5c276bd571ce66fd39ab2467fea214d"
+      "bytes": 36270,
+      "sha256": "5f0246bf24528b48a73d61d28e707ffb8f896d57a2e24f99ee65063d60ad6c51"
     },
     {
       "path": "thumbnails/-iosaltstore-pal.png",
@@ -1769,6 +1799,11 @@
       "sha256": "26003fe798f5a67900d69129a5b2b6855db341049def5945ca45ce5a716416f4"
     },
     {
+      "path": "thumbnails/iphone-photo-location-remove-share.png",
+      "bytes": 97298,
+      "sha256": "7bce578d0bb046fb0059d880de05d75420a72fe007c31201ab695ac105a2abe6"
+    },
+    {
       "path": "thumbnails/iPhone-PS2-Emulator.png",
       "bytes": 101255,
       "sha256": "a99a7f002d56d09a490b2e4d11a116fc0721dfa40c8e14568e31f7e6454f4d9a"
@@ -1802,6 +1837,11 @@
       "path": "thumbnails/items.png",
       "bytes": 125792,
       "sha256": "685296633a8c853ee6b865a72994bb201137e71851af39469f680ee643515956"
+    },
+    {
+      "path": "thumbnails/joshin-dpoint-five-times-150-points.png",
+      "bytes": 99911,
+      "sha256": "03079917bc9227c7d67c615ef2b9ba0b3e6a98648dd10d92d8a10453c31fc445"
     },
     {
       "path": "thumbnails/JQ.png",
@@ -2362,6 +2402,11 @@
       "path": "thumbnails/Yafuoku.png",
       "bytes": 109865,
       "sha256": "e643d7984bcc9ae44b10014e05d158e0f5f39cb6480882a9dca904ac3b573416"
+    },
+    {
+      "path": "thumbnails/yahoo-paypay-festival-bonus-order-total.png",
+      "bytes": 99474,
+      "sha256": "fd20821a6dacb544dc9f623bcfeba6224a62c01783dbcbb3cbd80ba5d0f89874"
     },
     {
       "path": "thumbnails/zoomcss.png",
