@@ -34,3 +34,5 @@ tags: ["PayPay","楽天ポイント","期間限定ポイント","有効期限"]
 返品後に履歴へ「付与取消」が出た場合は、期限切れとは別です。[PayPayの返金とポイント付与取消の違い](./paypay-refund-point-cancel.html)で確認できます。
 
 別府市の券を持っている人は、[べっぷぽかぽかクーポンの残高・使える店舗の確認方法](./beppu-pokapoka-coupon-paypay.html)も参考にしてください。PayPay商品券は期間限定ポイントとは別に表示されます。
+
+年末のYahoo!ショッピングでためる場合は、[超PayPay祭の5,000円・2万円の合算と付与条件](yahoo-paypay-festival-bonus-order-total.html)も確認できます。
