@@ -33,3 +33,5 @@ iCloudに空きがあるのに「iPhoneのストレージがいっぱい」と�
 ## 本体だけ空けたいなら、写真アプリで消さない
 
 iCloud写真で同期している写真をiPhoneの写真アプリから消すと、同じApple Accountで同期している**ほかの端末やiCloudにも削除が反映**されます。残したい写真は削除せず、最適化に任せるか、先にPCなどへ独立したコピーを保存しましょう。[AppleのiCloudストレージ管理](https://support.apple.com/ja-jp/108922)でも同じ注意があります。
+
+同じ写真が何枚もある場合は、[iPhoneの写真に「重複項目」が出ないときの確認手順](./iphone-photos-duplicates-not-showing.html)も役立ちます。
