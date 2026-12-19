@@ -314,4 +314,6 @@ description: "ローカルLLM用のミニPCは何を選ぶべき？GMKtec EVO-X1
 </ul>
 </div>
 
+<p>AI向けの専用機ではなく、普段使いの中古ノートPCを探しているなら、<a href="./pc-wrap-warranty-battery-return.html">PC WRAPのバッテリー保証と7日間の返品条件</a>も先に確認しておくと選びやすくなります。</p>
+
 </div>
