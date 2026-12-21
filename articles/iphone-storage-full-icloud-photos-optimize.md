@@ -35,3 +35,5 @@ iCloudに空きがあるのに「iPhoneのストレージがいっぱい」と�
 iCloud写真で同期している写真をiPhoneの写真アプリから消すと、同じApple Accountで同期している**ほかの端末やiCloudにも削除が反映**されます。残したい写真は削除せず、最適化に任せるか、先にPCなどへ独立したコピーを保存しましょう。[AppleのiCloudストレージ管理](https://support.apple.com/ja-jp/108922)でも同じ注意があります。
 
 同じ写真が何枚もある場合は、[iPhoneの写真に「重複項目」が出ないときの確認手順](./iphone-photos-duplicates-not-showing.html)も役立ちます。
+
+<p>iCloud写真の取り込みが止まっているなら <a href="./iphone-icloud-photos-sync-paused-status.html">iCloud写真の同期が一時停止したら？iPhoneに出る表示別の再開方法</a>を確認してください。</p>

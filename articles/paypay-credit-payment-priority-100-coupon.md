@@ -33,3 +33,5 @@ PayPayのホーム画面で**ベルの横のアイコン → 支払い方法の�
 - [PayPayカードのクーポン条件](https://www.paypay-card.co.jp/event/)
 - [PayPayの支払い優先順位の設定手順](https://paypay.ne.jp/help/c0269/)
 
+
+<p>カードの利用可能額を戻すために前倒しで支払う場合は <a href="./paypay-card-early-bank-transfer-reflection.html">PayPayカードの前倒し振込は翌日反映？利用可能額と引き落としの確認先</a>を確認してください。</p>
