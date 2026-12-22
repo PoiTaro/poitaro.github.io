@@ -54,7 +54,7 @@
     "title": "ローソン「驚愕ギフトカード祭」2026年12月版｜合算・対象カード・応募期限",
     "date": "2026-12-22",
     "datePublished": "2026-12-21T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -81,7 +81,46 @@
         "id": "googleplayの10とは締切が1日違う"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
+  },
+  {
+    "slug": "pc-wrap-office-wps-microsoft",
+    "url": "articles_html/pc-wrap-office-wps-microsoft.html",
+    "title": "PC WRAPの中古パソコンにOfficeは付く？WPSとMicrosoftの見分け方",
+    "date": "2026-12-22",
+    "datePublished": "2026-12-21T15:00:00.000Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
+    "dateModifiedLabel": "2026-12-22",
+    "category": "ガジェット",
+    "categoryColor": "#0a0a0a",
+    "image": "../thumbnails/pc-wrap-office-wps-microsoft.png",
+    "imageAbsolute": "https://poitaro.com/thumbnails/pc-wrap-office-wps-microsoft.png",
+    "ogImage": "https://poitaro.com/thumbnails/pc-wrap-office-wps-microsoft.png",
+    "description": "PC WRAPの中古パソコンで、Windows 11とOffice付属を見分ける方法。WPSとMicrosoft Officeの違い、購入後の認証、返品時の注意点。",
+    "tags": [
+      "PC WRAP",
+      "中古パソコン",
+      "Microsoft Office"
+    ],
+    "toc": [
+      {
+        "text": "Windows 11・WPS・Microsoft Officeは、どこが違う？",
+        "id": "windows11wpsmicrosoftofficeはどこが違う"
+      },
+      {
+        "text": "学校の契約があれば、追加購入がいらない場合も",
+        "id": "学校の契約があれば追加購入がいらない場合も"
+      },
+      {
+        "text": "PC WRAPではカードが届く。ソフトの設定は自分で",
+        "id": "pcwrapではカードが届くソフトの設定は自分で"
+      },
+      {
+        "text": "注文前のチェック",
+        "id": "注文前のチェック"
+      }
+    ],
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "seven-eleven-paypay-jumbo-700-yen-new-year",
@@ -89,7 +128,7 @@
     "title": "セブンのPayPayジャンボは700円で対象？アプリ連携と対象外の支払い",
     "date": "2026-12-22",
     "datePublished": "2026-12-21T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.262Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -116,7 +155,7 @@
         "id": "スムージー半額はセブンアプリ連携が必要"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.262Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "skylark-year-end-lottery-500-yen",
@@ -124,7 +163,7 @@
     "title": "すかいらーく年末宝くじの500円はクーポン・ポイント利用後？ガストでの受け取り方",
     "date": "2026-12-22",
     "datePublished": "2026-12-21T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.262Z",
+    "dateModified": "2026-12-22T14:18:04.651Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -151,7 +190,7 @@
         "id": "くじがないときは3営業日開封は元日正午から"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.262Z"
+    "updatedAt": "2026-12-22T14:18:04.651Z"
   },
   {
     "slug": "iphone-icloud-photos-sync-paused-status",
@@ -159,7 +198,7 @@
     "title": "iCloud写真の同期が一時停止したら？iPhoneに出る表示別の再開方法",
     "date": "2026-12-21",
     "datePublished": "2026-12-20T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "#003366",
@@ -182,7 +221,7 @@
         "id": "いきなり同期を切らずwi-fiと電源で待つ"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "lawson-google-play-gift-stamp-5000",
@@ -190,7 +229,7 @@
     "title": "ローソンのGoogle Playギフト10％は合算できる？5,000円スタンプと応募期限",
     "date": "2026-12-21",
     "datePublished": "2026-12-20T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -217,7 +256,7 @@
         "id": "12月22日以降は驚愕ギフトカード祭にも応募できる"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "paypay-card-early-bank-transfer-reflection",
@@ -225,7 +264,7 @@
     "title": "PayPayカードの前倒し振込は翌日反映？利用可能額と引き落としの確認先",
     "date": "2026-12-21",
     "datePublished": "2026-12-20T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -248,7 +287,7 @@
         "id": "21日以降はアプリでの前倒しと銀行振込を混同しない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "iphone-photos-trash-grey-computer-sync",
@@ -256,7 +295,7 @@
     "title": "iPhoneの写真でゴミ箱がグレーで消せない？パソコン同期した写真を外す方法",
     "date": "2026-12-20",
     "datePublished": "2026-12-19T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "#003366",
@@ -280,7 +319,7 @@
         "id": "macではfinderwindowsではappleデバイス"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "rakuten-pay-welcome-back-december-january-total",
@@ -288,7 +327,7 @@
     "title": "楽天ペイのおかえり500ポイントは12月と1月で合算できる？2,500円の対象期間",
     "date": "2026-12-20",
     "datePublished": "2026-12-19T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -315,7 +354,7 @@
         "id": "店頭払いのつもりでも対象に入らない手段がある"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "waon-saimatsu-welcia-maruetsu-kasumi-total",
@@ -323,7 +362,7 @@
     "title": "ウエルシア・マルエツ・カスミのWAON POINT歳末抽選は合算できる？別カードで払う前に確認",
     "date": "2026-12-20",
     "datePublished": "2026-12-19T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.264Z",
+    "dateModified": "2026-12-22T14:18:04.652Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -351,7 +390,7 @@
         "id": "締切は12月31日1万ポイントは抽選"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.264Z"
+    "updatedAt": "2026-12-22T14:18:04.652Z"
   },
   {
     "slug": "biccamera-dpay-five-percent-store-online",
@@ -359,7 +398,7 @@
     "title": "ビックカメラのd払い＋5％は店頭とネットで合算できる？5,000円条件の数え方",
     "date": "2026-12-19",
     "datePublished": "2026-12-18T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.250Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -386,7 +425,7 @@
         "id": "2000ポイントの上限も店頭とネットで別"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.250Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "iphone-photos-duplicates-not-showing",
@@ -394,7 +433,7 @@
     "title": "iPhoneの写真に「重複項目」が出ない？表示場所と検出を待つときの確認手順",
     "date": "2026-12-19",
     "datePublished": "2026-12-18T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "#003366",
@@ -421,7 +460,7 @@
         "id": "結合後は最近削除した項目も確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "korea-esim-three-nights-72-hours",
@@ -429,7 +468,7 @@
     "title": "韓国3泊4日のeSIM、3日と4日どっち？グロモバの72時間で足りる旅程",
     "date": "2026-12-19",
     "datePublished": "2026-12-18T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ガジェット",
     "categoryColor": "#0a0a0a",
@@ -456,7 +495,7 @@
         "id": "申し込む前に日数と通信手段を確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "paypay-elqr-year-end-maintenance-2026",
@@ -464,7 +503,7 @@
     "title": "PayPayで年末年始に税金が払えない？eL-QRは1月4日8:30再開予定",
     "date": "2026-12-19",
     "datePublished": "2026-12-18T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -487,7 +526,7 @@
         "id": "バーコードがある場合もアプリと店頭は別"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "pc-wrap-warranty-battery-return",
@@ -495,7 +534,7 @@
     "title": "PC WRAPの3年保証はバッテリーも対象？中古ノートPCの返品期限と購入前チェック",
     "date": "2026-12-19",
     "datePublished": "2026-12-18T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ガジェット",
     "categoryColor": "#0a0a0a",
@@ -523,7 +562,7 @@
         "id": "届いた日にチェックしたい3つ"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "iphone-photo-location-remove-share",
@@ -531,7 +570,7 @@
     "title": "iPhoneの写真を位置情報なしで送る方法｜AirDropで送る分だけ消すには？",
     "date": "2026-12-18",
     "datePublished": "2026-12-17T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ライフハック/ガジェット",
     "categoryColor": "blue",
@@ -555,7 +594,7 @@
         "id": "元の写真でも消したいなら位置情報を調整"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "joshin-dpoint-five-times-150-points",
@@ -563,7 +602,7 @@
     "title": "ジョーシンのdポイント5倍は税込いくら？150ポイント条件とカード2枚の注意点",
     "date": "2026-12-18",
     "datePublished": "2026-12-17T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -590,7 +629,7 @@
         "id": "先に買った場合も1月17日までにエントリー"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "yahoo-paypay-festival-bonus-order-total",
@@ -598,7 +637,7 @@
     "title": "超PayPay祭の5,000円・2万円は合算できる？クーポン・送料の数え方【12月18日〜】",
     "date": "2026-12-18",
     "datePublished": "2026-12-17T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.264Z",
+    "dateModified": "2026-12-22T14:18:04.652Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -625,7 +664,7 @@
         "id": "最大21と今回の47は別"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.264Z"
+    "updatedAt": "2026-12-22T14:18:04.652Z"
   },
   {
     "slug": "iphone-sms-code-unknown-senders-filter",
@@ -633,7 +672,7 @@
     "title": "iPhoneでSMS認証コードが届かない？「不明な差出人」と通知の確認順",
     "date": "2026-12-17",
     "datePublished": "2026-12-16T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ライフハック/ガジェット",
     "categoryColor": "blue",
@@ -656,7 +695,7 @@
         "id": "どの箱にも見当たらないなら受信自体を切り分け"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "matsuya-dpay-weekend-20-percent-800",
@@ -664,7 +703,7 @@
     "title": "松屋のd払い最大20％は券売機も対象？800円の事前決済と曜日別上限",
     "date": "2026-12-17",
     "datePublished": "2026-12-16T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.259Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -687,7 +726,7 @@
         "id": "金土日の2000円で1回の上限400ポイント"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.259Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "paypay-credit-payment-priority-100-coupon",
@@ -695,7 +734,7 @@
     "title": "PayPayクレジットを優先順位1位にすると100ポイント？通知と1,000円の条件",
     "date": "2026-12-17",
     "datePublished": "2026-12-16T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -717,7 +756,7 @@
         "id": "順位を変える場所と元に戻すタイミング"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "iphone-airdrop-code-not-showing",
@@ -725,7 +764,7 @@
     "title": "iPhoneのAirDropコードが出ない？連絡先にない相手へ送る手順",
     "date": "2026-12-16",
     "datePublished": "2026-12-15T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ライフハック/ガジェット",
     "categoryColor": "blue",
@@ -747,7 +786,7 @@
         "id": "相手は表示されるのにコードが出ない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "ksdenki-online-paypay-point-up",
@@ -755,7 +794,7 @@
     "title": "ケーズデンキのPayPay最大2％は店頭も対象？オンラインの曜日・3,000円条件",
     "date": "2026-12-16",
     "datePublished": "2026-12-15T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -777,7 +816,7 @@
         "id": "注文画面で見るのは支払う曜日とpaypayの金額"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "rakuten-pay-u25-first-payment-cap",
@@ -785,7 +824,7 @@
     "title": "U25はじめての楽天ペイは4,000円で上限？20％と25％の違い・初回条件",
     "date": "2026-12-16",
     "datePublished": "2026-12-15T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -807,7 +846,7 @@
         "id": "ポイントカードを見せただけでは対象の初決済にならない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "dpay-otoku-tab-tap-lottery",
@@ -815,7 +854,7 @@
     "title": "d払いの「おトク」タブで最大1,000ポイントは毎月もらえる？4か所タップの条件",
     "date": "2026-12-15",
     "datePublished": "2026-12-14T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.251Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -837,7 +876,7 @@
         "id": "当選結果は翌月末ごろ"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.251Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "paypay-asahikasei-20-coupon-total",
@@ -845,7 +884,7 @@
     "title": "ウエルシア・ツルハのPayPay最大20％は割引後500円？サランラップなどの還元条件",
     "date": "2026-12-15",
     "datePublished": "2026-12-14T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -867,7 +906,7 @@
         "id": "対象商品と付与時期を先に確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "rakuten-pay-pointcard-double-cash",
@@ -875,7 +914,7 @@
     "title": "楽天ペイのポイントカード2倍は現金払いでも対象？提示するバーコードと対象外店舗",
     "date": "2026-12-15",
     "datePublished": "2026-12-14T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -897,7 +936,7 @@
         "id": "初めてなら全員利用経験があれば抽選"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "dpay-gift-code-lottery-winter-2026",
@@ -905,7 +944,7 @@
     "title": "d払いのギフトコード抽選はどこで買う？1,000円条件と対象外の購入先",
     "date": "2026-12-14",
     "datePublished": "2026-12-13T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.251Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -928,7 +967,7 @@
         "id": "2000円を1回買っても抽選は1口"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.251Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "iphone-storage-full-icloud-photos-optimize",
@@ -936,7 +975,7 @@
     "title": "iCloudに空きがあるのにiPhoneの容量がいっぱい？写真を消す前に見る設定",
     "date": "2026-12-14",
     "datePublished": "2026-12-13T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -963,7 +1002,7 @@
         "id": "本体だけ空けたいなら写真アプリで消さない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "paypay-push-coupon-200-january-2027",
@@ -971,7 +1010,7 @@
     "title": "PayPayの通知オンで200ポイントはいつ？対象者と400円クーポンの使い方",
     "date": "2026-12-14",
     "datePublished": "2026-12-13T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -994,7 +1033,7 @@
         "id": "1月18日からは獲得してから実店舗で支払う"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "ahamo-iphone-esim-quick-transfer-not-showing",
@@ -1002,7 +1041,7 @@
     "title": "ahamoのeSIMクイック転送が出ない？iPhone機種変更で旧端末を消す前の確認",
     "date": "2026-12-13",
     "datePublished": "2026-12-12T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.249Z",
+    "dateModified": "2026-12-22T14:18:04.641Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1029,7 +1068,7 @@
         "id": "下取り初期化は新端末で通信を見てから"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.249Z"
+    "updatedAt": "2026-12-22T14:18:04.641Z"
   },
   {
     "slug": "dpay-otoshidama-message-card-2027",
@@ -1037,7 +1076,7 @@
     "title": "d払いでお年玉を送るには？メッセージカードの使い方と1万ポイント抽選の条件",
     "date": "2026-12-13",
     "datePublished": "2026-12-12T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.251Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1060,7 +1099,7 @@
         "id": "300円を2回送っても抽選の条件には届かない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.251Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "paypay-gift-first-100-points-december-2026",
@@ -1068,7 +1107,7 @@
     "title": "PayPayギフトで100ポイントもらうには？初回500円と残高送金の違い",
     "date": "2026-12-13",
     "datePublished": "2026-12-12T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1091,7 +1130,7 @@
         "id": "初回を500円未満で使わない"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "iphone-offline-map-walking-apple-google",
@@ -1099,7 +1138,7 @@
     "title": "iPhoneで圏外でも徒歩ナビは使える？AppleマップとGoogleマップのオフラインの違い",
     "date": "2026-12-12",
     "datePublished": "2026-12-11T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1127,7 +1166,7 @@
         "id": "出かける前に1回だけ通信を切って試す"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "line-gift-christmas-coupon-timing-2026",
@@ -1135,7 +1174,7 @@
     "title": "LINEギフトのクリスマス10％クーポンが使えない？12月21日の利用開始と20％との違い",
     "date": "2026-12-12",
     "datePublished": "2026-12-11T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1158,7 +1197,7 @@
         "id": "今日送りたいなら先にショップのページを開く"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "pampers-rakuten-winter-cashback-2026",
@@ -1166,7 +1205,7 @@
     "title": "パンパースの楽天40％還元は楽天市場も対象？西松屋・ダイレックスでの払い方",
     "date": "2026-12-12",
     "datePublished": "2026-12-11T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.260Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1190,7 +1229,7 @@
         "id": "40は一部シリーズ上限は合計3000ポイント"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.260Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "iphone-5g-connected-no-internet",
@@ -1198,7 +1237,7 @@
     "title": "iPhoneで5G表示なのにネットがつながらないときは？LTEに切り替えて原因を切り分ける",
     "date": "2026-12-11",
     "datePublished": "2026-12-10T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1226,7 +1265,7 @@
         "id": "ときどきしか起きないなら復旧前にメモを残す"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "seven-softbank-super-paypay-coupon",
@@ -1234,7 +1273,7 @@
     "title": "セブンのスーパーPayPayクーポンが使えない？ソフトバンクの10％はどのアプリで払う？",
     "date": "2026-12-11",
     "datePublished": "2026-12-10T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.262Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1261,7 +1300,7 @@
         "id": "出てこないときはスーパーの方か確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.262Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "teppay-20-percent-december-2026",
@@ -1269,7 +1308,7 @@
     "title": "teppayの20％還元は12月13日で早期終了。Suicaチャージは対象？",
     "date": "2026-12-11",
     "datePublished": "2026-12-10T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.263Z",
+    "dateModified": "2026-12-22T14:18:04.651Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1296,7 +1335,7 @@
         "id": "付与は決済から7営業日後"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.263Z"
+    "updatedAt": "2026-12-22T14:18:04.651Z"
   },
   {
     "slug": "amazon-dpoint-first-link-december-2026",
@@ -1304,7 +1343,7 @@
     "title": "Amazonのdポイント連携は買い物なしでも対象？12月26日までの10ポイントと抽選",
     "date": "2026-12-10",
     "datePublished": "2026-12-09T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.249Z",
+    "dateModified": "2026-12-22T14:18:04.641Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1332,7 +1371,7 @@
         "id": "10ポイントがすぐ表示されなくても大丈夫"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.249Z"
+    "updatedAt": "2026-12-22T14:18:04.641Z"
   },
   {
     "slug": "iphone-unknown-calls-voicemail",
@@ -1340,7 +1379,7 @@
     "title": "iPhoneで知らない番号がすぐ留守電になる？着信音を鳴らす設定と履歴の見方",
     "date": "2026-12-10",
     "datePublished": "2026-12-09T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1368,7 +1407,7 @@
         "id": "連絡先の相手まで鳴らないなら別の設定を確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "lawson-dpoint-777-winter-2026",
@@ -1376,7 +1415,7 @@
     "title": "ローソンのdポイント777倍はd払い必須？税抜200円とカード提示の条件",
     "date": "2026-12-10",
     "datePublished": "2026-12-09T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1404,7 +1443,7 @@
         "id": "12月に1回エントリーすれば1月2月も使える"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "famipay-20-percent-winter-2026-cap",
@@ -1412,7 +1451,7 @@
     "title": "ファミペイ20％還元は残高払いでも対象？翌月払い1円と上限の見方",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.251Z",
+    "dateModified": "2026-12-22T14:18:04.643Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1440,7 +1479,7 @@
         "id": "suicaチャージや請求書払いは対象外"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.251Z"
+    "updatedAt": "2026-12-22T14:18:04.643Z"
   },
   {
     "slug": "iphone-siri-ai-option-not-showing",
@@ -1448,7 +1487,7 @@
     "title": "iPhoneに「Siri AI（ベータ版）を試す」が出ない？対応機種と言語の確認順",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.256Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1476,7 +1515,7 @@
         "id": "設定siriから試す"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.256Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "rakuten-pay-anywhere-coupon-round-six-2026",
@@ -1484,7 +1523,7 @@
     "title": "楽天ペイの全国どこでもクーポンが出ない？第5弾・第6弾はいつから使える？",
     "date": "2026-12-09",
     "datePublished": "2026-12-08T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1512,7 +1551,7 @@
         "id": "500円は何回かの合計ではなく1会計"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "au-carrier-billing-app-store-winter-2026",
@@ -1520,7 +1559,7 @@
     "title": "App Storeのauかんたん決済でPontaがもらえる？100円・2,000円の条件",
     "date": "2026-12-08",
     "datePublished": "2026-12-07T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.250Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1545,7 +1584,7 @@
         "id": "iphoneとandroidで選ぶ支払い方法"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.250Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "beppu-pokapoka-coupon-paypay",
@@ -1593,7 +1632,7 @@
     "title": "LINEマンガのPayPayスクラッチが出ない？コインを買う場所と200円の条件",
     "date": "2026-12-08",
     "datePublished": "2026-12-07T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1621,7 +1660,7 @@
         "id": "購入期限とくじを削る期限は別"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "iphone-mynumber-card-device-switch",
@@ -1629,7 +1668,7 @@
     "title": "iPhoneのマイナンバーカードは機種変更で引き継げる？旧端末と新端末でやること",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1653,7 +1692,7 @@
         "id": "新しいiphoneで用意するもの"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "limited-points-expiry-paypay-rakuten",
@@ -1661,7 +1700,7 @@
     "title": "PayPay・楽天の期間限定ポイントはいつ失効？有効期限と使える先の確認方法",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1689,7 +1728,7 @@
         "id": "期限が近いときは合計より先に使い道を確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "rakuten-pay-winter-three-stores-2026",
@@ -1697,7 +1736,7 @@
     "title": "楽天ペイの冬キャンペーン「3店舗で1万ポイント」は全員？500円と店舗数の数え方",
     "date": "2026-12-07",
     "datePublished": "2026-12-06T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.262Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1725,7 +1764,7 @@
         "id": "デビューボーナスとは別のキャンペーン"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.262Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "iphone-airplay-not-working",
@@ -1733,7 +1772,7 @@
     "title": "iPhoneのAirPlayができないときは？テレビが出ない・動画だけ映らない場合の確認順",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "iPhone活用術",
     "categoryColor": "blue",
@@ -1761,7 +1800,7 @@
         "id": "音だけ出ない場合"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "paypay-refund-point-cancel",
@@ -1769,7 +1808,7 @@
     "title": "PayPayで返金されたのに「ポイント付与取消」？残高と取引履歴の見分け方",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.261Z",
+    "dateModified": "2026-12-22T14:18:04.649Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1797,7 +1836,7 @@
         "id": "付与取消は支払いに使ったポイントとは別"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.261Z"
+    "updatedAt": "2026-12-22T14:18:04.649Z"
   },
   {
     "slug": "receipt-app-submission-deadlines",
@@ -1805,7 +1844,7 @@
     "title": "レシートポイ活は何日前まで？ONE・楽天パシャで見落としやすい投稿期限",
     "date": "2026-12-06",
     "datePublished": "2026-12-05T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.262Z",
+    "dateModified": "2026-12-22T14:18:04.650Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1829,7 +1868,7 @@
         "id": "昔のきょうのレシートの記事を見たときは"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.262Z"
+    "updatedAt": "2026-12-22T14:18:04.650Z"
   },
   {
     "slug": "direx-payment-methods",
@@ -1837,7 +1876,7 @@
     "title": "ダイレックスでPayPay・楽天ペイは使える？支払い方法をレジに並ぶ前に確認",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.250Z",
+    "dateModified": "2026-12-22T14:18:04.642Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ポイ活",
     "categoryColor": "green",
@@ -1866,7 +1905,7 @@
         "id": "ポイントカードも出したいときは"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.250Z"
+    "updatedAt": "2026-12-22T14:18:04.642Z"
   },
   {
     "slug": "iphone-game-controller-not-working",
@@ -1874,7 +1913,7 @@
     "title": "iPhoneでゲームコントローラーがつながらない・反応しないときの直し方",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.255Z",
+    "dateModified": "2026-12-22T14:18:04.646Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "ゲーム",
     "categoryColor": "purple",
@@ -1903,7 +1942,7 @@
         "id": "有線でつなぐならケーブルも確認"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.255Z"
+    "updatedAt": "2026-12-22T14:18:04.646Z"
   },
   {
     "slug": "line-premium-block",
@@ -1911,7 +1950,7 @@
     "title": "LINEプレミアムブロックは相手に通知される？普通のブロックとの違いと設定方法",
     "date": "2026-12-05",
     "datePublished": "2026-12-04T15:00:00.000Z",
-    "dateModified": "2026-12-22T01:27:22.257Z",
+    "dateModified": "2026-12-22T14:18:04.647Z",
     "dateModifiedLabel": "2026-12-22",
     "category": "アプリ",
     "categoryColor": "blue",
@@ -1943,7 +1982,7 @@
         "id": "無料期間が終わったあとや解除したときは"
       }
     ],
-    "updatedAt": "2026-12-22T01:27:22.257Z"
+    "updatedAt": "2026-12-22T14:18:04.647Z"
   },
   {
     "slug": "line-scheduled-message-lab-end",
