@@ -385,6 +385,14 @@
             margin: 2rem 0;
             border: 1px solid #E5E7EB;
         }
+        /* Preserve the original size of 1px measurement images without changing their markup. */
+        #article-body img[width="1"][height="1"] {
+            width: 1px;
+            height: 1px;
+            margin: 0;
+            padding: 0;
+            border: 0;
+        }
         #article-body hr {
             border: none;
             height: 3px;
