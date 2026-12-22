@@ -34,3 +34,5 @@ tags: ["d払い","松屋","dポイント"]
 
 対象ブランドと注文日の扱いは[松屋フーズの案内](https://www.matsuyafoods.co.jp/whatsnew/campaign/200446.html)、対象の支払い方法やポイント履歴は[dポイントクラブの規約](https://dpoint.docomo.ne.jp/static/cp/lp_920398_PB8043/)を確認してください。
 
+
+ガストなどのアプリ抽選は条件が異なります。[すかいらーく年末宝くじの500円の数え方](/articles_html/skylark-year-end-lottery-500-yen.html)では、クーポンやポイントを使った場合も会計例で確認できます。
