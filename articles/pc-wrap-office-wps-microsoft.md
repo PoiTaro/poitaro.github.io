@@ -44,6 +44,8 @@ PC WRAPのFAQによると、WPS OfficeやMicrosoft Officeの対象商品は、�
 2. 自分のアカウントで既に使える契約がないか確認。
 3. 必要なら商品ページでOfficeオプションを選び、**本体価格ではなく追加後の合計**で比較。
 
+メモリ容量も迷っているなら、[中古ノートPCの8GB・16GBの選び方と増設時の保証](/articles_html/pc-wrap-memory-upgrade-check.html)も参考にしてください。
+
 PC WRAPの在庫一覧で、必要なOfficeを追加できるか確認できます。
 
 <div style="width:300px;max-width:100%;margin:0 auto;text-align:center;">
