@@ -35,3 +35,5 @@ tags: ["PayPay","セブン-イレブン","キャンペーン"]
 [スムージー半額クーポン](https://paypay.ne.jp/event/seven-eleven-20261101/)は別企画です。こちらは**セブン-イレブンアプリに連携したPayPay**で、対象分を1回に税抜636円または税込700円以上支払うのが条件。条件達成は1月3日まで、受け取ったクーポンの利用は1月9日までです。普段のPayPayアプリだけで払う場合、ジャンボには参加できても、このクーポンの条件は満たしません。
 
 公式：[PayPayジャンボの条件、付与率・規約](https://paypay.ne.jp/event/seven-eleven-20261226/)／[PayPayの開催告知](https://paypay.ne.jp/notice/20261221/cp-seven-eleven/)
+
+スマホのクレジットカードタッチ決済を使う人は、別企画の[nanacoポイント10倍と2,000ポイント上限](./nanaco-smartphone-touch-ten-times-cap.html)も確認できます。

@@ -37,3 +37,5 @@ iCloud写真で同期している写真をiPhoneの写真アプリから消す�
 同じ写真が何枚もある場合は、[iPhoneの写真に「重複項目」が出ないときの確認手順](./iphone-photos-duplicates-not-showing.html)も役立ちます。
 
 <p>iCloud写真の取り込みが止まっているなら <a href="./iphone-icloud-photos-sync-paused-status.html">iCloud写真の同期が一時停止したら？iPhoneに出る表示別の再開方法</a>を確認してください。</p>
+
+共有アルバムで写真を保管するつもりなら、[iOS 27で変わった共有アルバムの容量と画質](./iphone-shared-albums-ios27-icloud-storage.html)も削除前に確認しておきましょう。
