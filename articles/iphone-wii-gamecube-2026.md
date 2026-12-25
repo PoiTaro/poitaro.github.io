@@ -1,9 +1,9 @@
 ---
-title: "iPhoneでWii/ゲームキューブを遊ぶ方法 2026年版【DolphiniOS中心】"
+title: "iPhoneでWii・ゲームキューブは快適に遊べる？機種・JIT・コントローラー選び"
 date: "2026-07-22"
 category: "iPhone活用術"
 categoryColor: "#7c3aed"
-description: "iPhoneでWiiやゲームキューブを遊ぶ方法を2026年版で整理。DolphiniOSの立ち位置、JITの壁、向いている端末、始める前の注意点まで分かりやすくまとめます。"
+description: "iPhoneのWii・ゲームキューブ環境を選ぶための比較ガイド。DolphiniOS、JIT、機種の性能、発熱やコントローラーのチェックポイントをまとめます。"
 tags: ["DolphiniOS", "iPhone", "Wii", "ゲームキューブ", "エミュレーター"]
 ---
 
@@ -13,6 +13,8 @@ tags: ["DolphiniOS", "iPhone", "Wii", "ゲームキューブ", "エミュレー�
 ただし、3DS系より一段ハードルが高いです。
 
 理由はシンプルで、Wii/ゲームキューブは動作負荷が高めで、さらにiPhone側には**JIT**という有名な壁があるからです。
+
+導入手順やiOS別の対応状況を確認したい方は、[DolphiniOSの入れ方とJIT対応状況](./DolphiniOS.html)を先にご覧ください。この記事は、導入前の端末・コントローラー選びや、動作が快適かを判断するためのガイドです。
 
 なのでこの記事では、
 
@@ -179,13 +181,11 @@ Wii/ゲームキューブはゲームデータも軽くありませんし、
 
 ### App Storeだけで完結する？
 
-2026年時点では、Wii/ゲームキューブ系はそういう温度感ではありません。  
-ここはやっぱり、3DS系より重いです。
+DolphiniOSは開発元の案内ではApp Store・AltStore PALには対応していません。導入方法とJITの条件は[公式の配布ページ](https://dolphinios.oatmealdome.me/download/)で確認できます。
 
 ### 脱獄しないと無理？
 
-「完全に無理」とまでは言いませんが、  
-**何も準備せず快適に、というわけにはいかない** と考えた方が近いです。
+脱獄は必須ではありません。SideStoreやAltStore Classicなどの導入方法が案内されています。ただし、使うiOS・端末・DolphiniOSの版によってJITの対応状況が異なります。
 
 ### どのゲームでも同じように動く？
 

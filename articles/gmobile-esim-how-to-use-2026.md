@@ -201,6 +201,8 @@ description: "グロモバeSIMの使い方を、購入前の確認、プラン�
 <div class="grid grid-cols-[54px_1fr] border-2 border-[#0a0a0a]"><div class="bg-[#0a0a0a] text-white font-anton text-xl flex items-center justify-center">7</div><div class="p-4 text-sm">解決しなければ、注文番号と画面を添えて<strong>公式サポートへ連絡</strong></div></div>
 </div>
 
+<p class="text-sm leading-relaxed mb-6">旅行用回線で5Gが表示されていてもWebページを読み込めない場合は、<a href="./iphone-5g-connected-no-internet.html" class="font-bold">iPhoneの5G表示と実際の通信状況を切り分ける手順</a>も参考にしてください。まずは回線の設定と販売元の案内を優先し、iPhone本体の不具合との違いを確認しましょう。</p>
+
 <h2 id="pros-cons">グロモバeSIMのメリットと注意点</h2>
 
 <div class="grid md:grid-cols-2 gap-5 my-8">
