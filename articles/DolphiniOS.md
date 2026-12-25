@@ -1,7 +1,7 @@
 ---
 title: "iPhoneでWii・ゲームキューブを遊ぶ方法｜DolphiniOSの入れ方とJIT対応状況【2026年】"
 date: "2025-12-09"
-dateModified: "2026-12-25T02:16:41.847Z"
+dateModified: "2026-12-25T02:16:41Z"
 image: "https://placehold.co/1280x720/5e27cd/FFFFFF?text=DolphiniOS+on+iPhone+2025"
 category: "iPhone活用術"
 categoryColor: "blue"
