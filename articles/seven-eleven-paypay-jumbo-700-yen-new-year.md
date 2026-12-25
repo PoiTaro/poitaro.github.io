@@ -37,3 +37,5 @@ tags: ["PayPay","セブン-イレブン","キャンペーン"]
 公式：[PayPayジャンボの条件、付与率・規約](https://paypay.ne.jp/event/seven-eleven-20261226/)／[PayPayの開催告知](https://paypay.ne.jp/notice/20261221/cp-seven-eleven/)
 
 スマホのクレジットカードタッチ決済を使う人は、別企画の[nanacoポイント10倍と2,000ポイント上限](./nanaco-smartphone-touch-ten-times-cap.html)も確認できます。
+
+GUで年末の衣類を買うなら、[GUのPayPayスクラッチくじの3,000円条件](./gu-paypay-scratch-3000-yen.html)も確認してみてください。

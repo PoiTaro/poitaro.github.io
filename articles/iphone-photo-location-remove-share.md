@@ -36,3 +36,5 @@ iPhoneで**送る写真だけ位置情報を外したい**なら、「写真」�
 取り除けるのは**写真に付随する位置データ**です。写真そのものに店名、住所、特徴的な建物などが写っていると、場所を推測できることがあります。公開する写真は、送る前に画像の端まで確認しておくと安心です。
 
 公式：[Apple「写真」で位置情報メタデータを管理する](https://support.apple.com/ja-jp/guide/personal-safety/ips0d7a5df82/web)／[iPhoneで写真やビデオを共有する](https://support.apple.com/ja-jp/guide/iphone/iphf28f17237/27/ios/27)
+
+共有する写真の形式で迷ったら、[HEICをJPEGで送る場合の互換性設定](./iphone-heic-jpeg-share-compatibility.html)も参考になります。
