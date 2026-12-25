@@ -40,4 +40,6 @@ tags: ["eSIM","韓国旅行","グロモバeSIM"]
 
 インストールの流れは[グロモバeSIMの使い方・現地接続の手順](https://poitaro.com/articles_html/gmobile-esim-how-to-use-2026.html)へ。
 
+日本の電話番号で認証コードも受け取りたい場合は、[海外eSIMで日本のSMSを受け取るための回線設定](./travel-esim-sms-japanese-number.html)も確認しておきましょう。
+
 公式情報：[グロモバの韓国eSIM案内](https://www.gmobile.biz/esim/region/korea)／[LG U+韓国eSIMの設定マニュアル（72時間の例）](https://cdn.gmobile.biz/documents/rakuten/notes1-202412.pdf#page=2)
