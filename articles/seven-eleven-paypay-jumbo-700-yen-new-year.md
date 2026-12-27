@@ -1,6 +1,7 @@
 ---
 title: "セブンのPayPayジャンボは700円で対象？アプリ連携と対象外の支払い"
 date: "2026-12-22"
+dateModified: "2026-12-27T01:10:52Z"
 category: "ポイ活"
 categoryColor: "green"
 description: "2026年12月26日からのセブン-イレブンPayPayジャンボ。税込700円の条件、PayPayカードとの違い、購買情報への同意、半額クーポンとの違い。"
@@ -39,3 +40,5 @@ tags: ["PayPay","セブン-イレブン","キャンペーン"]
 スマホのクレジットカードタッチ決済を使う人は、別企画の[nanacoポイント10倍と2,000ポイント上限](./nanaco-smartphone-touch-ten-times-cap.html)も確認できます。
 
 GUで年末の衣類を買うなら、[GUのPayPayスクラッチくじの3,000円条件](./gu-paypay-scratch-3000-yen.html)も確認してみてください。
+
+正月三が日のお菓子無料企画は別の入会条件です。[セブンアプリのお菓子クーポンと対象商品](./seven-app-new-year-free-snack-2027.html)も整理しました。

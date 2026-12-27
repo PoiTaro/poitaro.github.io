@@ -1,6 +1,7 @@
 ---
 title: "PayPay・楽天の期間限定ポイントはいつ失効？有効期限と使える先の確認方法"
 date: "2026-12-07"
+dateModified: "2026-12-27T01:10:52Z"
 category: "ポイ活"
 categoryColor: "green"
 description: "PayPayと楽天の期間限定ポイントはどこで有効期限を見る？失効する額の確認方法、通常ポイントとの違い、使える先を整理します。"
@@ -38,3 +39,5 @@ tags: ["PayPay","楽天ポイント","期間限定ポイント","有効期限"]
 年末のYahoo!ショッピングでためる場合は、[超PayPay祭の5,000円・2万円の合算と付与条件](yahoo-paypay-festival-bonus-order-total.html)も確認できます。
 
 年末の納付書をPayPayで支払う予定なら、[eL-QR払いが止まる時間と納期限の確認手順](./paypay-elqr-year-end-maintenance-2026.html)も確認しておくと安心です。
+
+年末年始はポイントサイト自体の交換申請も休止することがあります。[モッピー・ハピタスの交換再開時刻](./point-site-year-end-exchange-2026-2027.html)を確認してください。
