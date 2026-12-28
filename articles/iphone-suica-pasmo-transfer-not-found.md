@@ -1,6 +1,7 @@
 ---
 title: "iPhone機種変更後にSuica・PASMOが見つからない？残高とカードを戻す手順"
 date: "2026-12-27"
+dateModified: "2026-12-28T01:18:45Z"
 category: "iPhone活用術"
 categoryColor: "blue"
 description: "iPhoneを機種変更したときにSuicaやPASMOがウォレットに見つからない場合。同じApple Accountで残高を再追加する方法、深夜の制限を整理。"
@@ -43,3 +44,5 @@ Appleの案内では交通系ICカードの追加にApple Accountの2ファク�
 JRE POINTからのチャージがまだ反映されないときは、[Suicaチャージの受け取り手順](./jre-point-suica-charge-not-reflected.html)を参照してください。機種変更時の[マイナンバーカードの追加方法](./iphone-mynumber-card-device-switch.html)は別の記事で解説しています。
 
 公式：[Apple ウォレットへの交通系ICカードの追加・移行](https://support.apple.com/ja-jp/108772)・[転送できない場合](https://support.apple.com/ja-jp/120475)・[交通系ICカードの使い方](https://support.apple.com/ja-jp/120474)。
+
+交通系ICカードではなくクレジットカードの登録に失敗する場合は、[Apple Payの決済カードを追加できないときの確認先](./iphone-apple-pay-card-add-failed-review.html)が参考になります。

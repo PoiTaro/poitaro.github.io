@@ -1,6 +1,7 @@
 ---
 title: "ローソン「驚愕ギフトカード祭」2026年12月版｜合算・対象カード・応募期限"
 date: "2026-12-22"
+dateModified: "2026-12-28T01:18:45Z"
 category: "ポイ活"
 categoryColor: "green"
 description: "Apple Gift CardとAmazonギフトカードは合算できる？ローソンの年末ギフトカード祭の対象商品、スタンプ、Google Play 10％との違いを解説。"
@@ -36,3 +37,5 @@ tags: ["ローソン","ギフトカード","Ponta"]
 [Google Playギフト10％企画](/articles_html/lawson-google-play-gift-stamp-5000.html)の対象商品なら、**12月22日〜1月6日の購入分**は条件を満たすと両方に使えます。アプリでのエントリーと応募はそれぞれ必要。1月7日の購入は、今回のギフトカード祭には間に合いますが、Google Playの10％企画には間に合いません。
 
 公式：[ローソンの対象商品・応募規約](https://www.lawson.co.jp/lab/app/art/1535325_8411.html)／[Google Play 10％の併用FAQ](https://www.lawson.co.jp/lab/app/art/1534209_8411.html)
+
+Switchの残高を追加する予定なら、別企画の[9,000円券で1,000円分もらえるキャンペーン](./lawson-nintendo-prepaid-9000-1000-newyear.html)も確認してみてください。
