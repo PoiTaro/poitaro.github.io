@@ -1,6 +1,7 @@
 ---
 title: "セブンの正月無料お菓子クーポン2027｜入会締切は前日23:59、対象商品は？"
 date: "2026-12-27"
+dateModified: "2026-12-29T01:54:51Z"
 category: "ポイ活"
 categoryColor: "green"
 description: "セブンの2027年新年祭で1月1〜3日に配信されるお菓子無料クーポン。各日の商品、会員登録の締切、利用期限を整理。"
@@ -39,3 +40,5 @@ tags: ["セブンイレブン","無料クーポン","新年祭","お菓子"]
 無料お菓子は会員登録と当日のクーポン提示がポイント。別企画の支払い金額や抽選条件をそのまま当てはめる必要はありません。買い物する予定がある場合は[セブンのPayPayジャンボの対象条件](./seven-eleven-paypay-jumbo-700-yen-new-year.html)も確認しておくと便利です。
 
 公式：[お菓子無料クーポンの対象商品と入会締切](https://www.sej.co.jp/cmp/app_okashi2701/)・[セブン新年祭の全企画](https://www.sej.co.jp/cmp/7fuku2612/)・[お年玉抽選の詳細](https://www.sej.co.jp/cmp/app_lottery2701/)。
+
+スイーツを買う場合は、[セブン新年祭のまとめ買い値引き（2〜10個の計算）](./seven-new-year-sweets-bulk-discount.html)も別に実施されています。

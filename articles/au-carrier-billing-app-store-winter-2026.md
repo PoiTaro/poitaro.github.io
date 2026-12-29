@@ -1,6 +1,7 @@
 ---
 title: "App Storeのauかんたん決済でPontaがもらえる？100円・2,000円の条件"
 date: "2026-12-08"
+dateModified: "2026-12-29T01:54:51Z"
 category: "ポイ活"
 categoryColor: "green"
 description: "auの冬のキャリア決済キャンペーンを解説。App Store・Google Playの対象決済と、100円からの初回特典、2,000円からの山分けの違い。"
@@ -37,3 +38,5 @@ iPhoneならApple Accountの支払い方法で「キャリア決済」、Android
 たとえば、久しぶりの利用で合計2,000円なら、10ポイントと山分け2口です。「最大5,000ポイント」は5万円以上の欄なので、ポイントだけを目当てに買い足す必要はありません。予定していたアプリや課金がある人は、[キャンペーンページ](https://camp.auone.jp/campaign/1d1ad133580b04f5b935e846)で対象条件を確認してから使うと取りこぼしを防げます。
 
 コンビニなどの普段の買い物で還元を確認したい人は、[ファミペイ20％還元の対象決済と上限](./famipay-20-percent-winter-2026-cap.html)も参考にしてください。
+
+iPhoneの決済を選び直すなら、[App Storeのメルペイ10％還元と初回設定特典](./merpay-app-store-winter-500-points.html)も比較してみてください。

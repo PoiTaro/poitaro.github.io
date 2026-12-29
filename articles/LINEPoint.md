@@ -1,6 +1,7 @@
 ---
 title: "【2025年決定版】LINEポイント爆貯め術！LINEミッション×Yahoo!経済圏で実質還元率を最大化する裏ワザ"
 date: "2025-11-18"
+dateModified: "2026-12-29T01:54:51Z"
 image: "https://placehold.co/1280x720/00B900/FFFFFF?text=LINE+Points+2025"
 category: "ポイ活・マネー"
 categoryColor: "green"
@@ -206,3 +207,5 @@ LINEポイントをPayPayポイントに交換する際、特別な上限はあ�
 
 さあ、僕と一緒に、賢く、したたかに。
 LINEとYahoo!を使い倒して、2025年を豊かに過ごしましょう！
+
+年末のスタンプ購入を考えているなら、[LINEあけおめスタンプ2027のポイント還元と締切](./line-new-year-sticker-points-2027.html)も確認しておきましょう。
