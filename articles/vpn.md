@@ -136,4 +136,6 @@ MillenVPNがあれば、海外にいながら日本のトレンドを追いか�
 
 <a href="https://px.a8.net/svt/ejp?a8mat=45E7LV+F5D2WI+3JTE+15OZHT" rel="nofollow">
 <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=250925827916&wid=001&eno=01&mid=s00000016565007003000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=45E7LV+F5D2WI+3JTE+15OZHT" alt=""> 
+<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=45E7LV+F5D2WI+3JTE+15OZHT" alt="">
+
+家族で複数端末からVPNを利用したい方は、[Surfsharkの同時接続台数と無料体験の制限](./surfshark-unlimited-devices-trial-limit.html)も比較の参考にしてください。動画配信サービスごとの利用条件も確認しましょう。
