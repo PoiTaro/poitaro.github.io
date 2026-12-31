@@ -40,3 +40,5 @@ iPhoneならApple Accountの支払い方法で「キャリア決済」、Android
 コンビニなどの普段の買い物で還元を確認したい人は、[ファミペイ20％還元の対象決済と上限](./famipay-20-percent-winter-2026-cap.html)も参考にしてください。
 
 iPhoneの決済を選び直すなら、[App Storeのメルペイ10％還元と初回設定特典](./merpay-app-store-winter-500-points.html)も比較してみてください。
+
+au PAY残高を家族に送る条件は別です。[予約送金とマネーライトの違い](./au-pay-scheduled-transfer-balance-cancel.html)で確認できます。

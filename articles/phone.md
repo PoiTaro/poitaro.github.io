@@ -60,3 +60,5 @@ iPhoneでSMSだけ通知されないときは、[不明な差出人のフィル�
 まだ届かない場合は、[LINEヘルプセンター：電話番号の認証ができない／認証番号が届かない](https://help.line.me/line/smartphone/categoryId/200001028?contentId=20000104&lang=ja)で、画面に出ているエラーを確認してください。
 
 LINEを使い始めてから、知らない相手とのつながりを整理したくなったら、[LINEプレミアムブロックと普通のブロックの違い](./line-premium-block.html)も参考にしてください。
+
+以前の番号のSMSを受け取れない機種変更なら、[旧端末の有無でLINEを引き継ぐ方法](./line-transfer-no-sms-old-device.html)を先に確認しましょう。
