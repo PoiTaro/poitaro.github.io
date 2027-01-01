@@ -44,3 +44,5 @@ tags: ["Apple初売り","楽天リーベイツ","楽天ポイント","iPhone"]
 Apple Storeアプリや実店舗から直接買う場合と、リーベイツ経由でApple公式ウェブサイトを使う場合を区別しましょう。アプリ課金の[メルペイ冬の還元](./merpay-app-store-winter-500-points.html)とは別のキャンペーンです。
 
 楽天市場側の初売りは別企画です。[新春ポイントアップ祭の購入金額・上限](./rakuten-newyear-pointup-5000-2027.html)も確認できます。
+
+既に持っているApple Gift CardやApple Account残高で支払う場合は、[ギフトカードとクレジットカードの併用ルール](./apple-gift-card-balance-credit-iphone-payment.html)も参考になります。

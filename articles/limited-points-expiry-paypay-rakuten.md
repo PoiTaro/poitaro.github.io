@@ -41,3 +41,5 @@ tags: ["PayPay","楽天ポイント","期間限定ポイント","有効期限"]
 年末の納付書をPayPayで支払う予定なら、[eL-QR払いが止まる時間と納期限の確認手順](./paypay-elqr-year-end-maintenance-2026.html)も確認しておくと安心です。
 
 年末年始はポイントサイト自体の交換申請も休止することがあります。[モッピー・ハピタスの交換再開時刻](./point-site-year-end-exchange-2026-2027.html)を確認してください。
+
+Yahoo!フリマの[24カウントダウンボーナス](./yahoo-flea-24h-bonus-500-2027.html)も期間限定PayPayポイントの企画です。
