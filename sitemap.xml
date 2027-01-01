@@ -2,27 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poitaro.com/</loc>
-    <lastmod>2026-12-31T03:26:45.793Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.608Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://poitaro.com/about.html</loc>
-    <lastmod>2026-12-31T03:26:45.376Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.253Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://poitaro.com/contact.html</loc>
-    <lastmod>2026-12-31T03:26:45.432Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.312Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://poitaro.com/shindan.html</loc>
-    <lastmod>2026-12-31T03:26:45.797Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.610Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/apple-gift-card-balance-credit-iphone-payment.html</loc>
+    <lastmod>2027-01-01T02:13:26.270Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/line-chat-backup-iphone-android-14days.html</loc>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/yahoo-flea-24h-bonus-500-2027.html</loc>
+    <lastmod>2027-01-01T02:13:26.286Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dokodemo-diga-free-tv.html</loc>
@@ -32,19 +50,19 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/au-pay-scheduled-transfer-balance-cancel.html</loc>
-    <lastmod>2026-12-31T03:26:45.392Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.270Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-transfer-no-sms-old-device.html</loc>
-    <lastmod>2026-12-31T03:26:45.401Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-newyear-pointup-5000-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:12:09.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -56,55 +74,55 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dpay-bank-charge-newyear-maintenance-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/famipay-digital-prepaid-newyear-5000.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/surfshark-unlimited-devices-trial-limit.html</loc>
-    <lastmod>2026-12-31T03:26:45.406Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.285Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-new-year-sticker-points-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.401Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/merpay-app-store-winter-500-points.html</loc>
-    <lastmod>2026-12-31T03:26:45.402Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.280Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/seven-new-year-sweets-bulk-discount.html</loc>
-    <lastmod>2026-12-31T03:26:45.405Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.284Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-apple-pay-card-add-failed-review.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/lawson-nintendo-prepaid-9000-1000-newyear.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/recruit-dpoint-newyear-omikuji-linked-before.html</loc>
-    <lastmod>2026-12-31T03:26:45.405Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,7 +134,7 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/point-site-year-end-exchange-2026-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -128,79 +146,79 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/famipay-mugen-cream-80-yen-coupon.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/jre-point-suica-charge-not-reflected.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/lolipop-gamers-auto-renewal-backup.html</loc>
-    <lastmod>2026-12-31T03:26:45.402Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.280Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-new-year-omikuji-500-yen.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/chobirich-points-one-yen-exchange.html</loc>
-    <lastmod>2026-12-31T03:26:45.393Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.271Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/gu-paypay-scratch-3000-yen.html</loc>
-    <lastmod>2026-12-31T03:26:45.397Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.275Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-heic-jpeg-share-compatibility.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-card-overseas-ten-percent-fee.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/travel-esim-sms-japanese-number.html</loc>
-    <lastmod>2026-12-31T03:26:45.406Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.286Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/id-cashback-100-yen-five-thousand-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.398Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.275Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-shared-albums-ios27-icloud-storage.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/nanaco-smartphone-touch-ten-times-cap.html</loc>
-    <lastmod>2026-12-31T03:26:45.402Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/pc-wrap-memory-upgrade-check.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,7 +230,7 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/pc-wrap-office-wps-microsoft.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -224,217 +242,217 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/skylark-year-end-lottery-500-yen.html</loc>
-    <lastmod>2026-12-31T03:26:45.405Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.284Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-icloud-photos-sync-paused-status.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/lawson-google-play-gift-stamp-5000.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-card-early-bank-transfer-reflection.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-photos-trash-grey-computer-sync.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-welcome-back-december-january-total.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/waon-saimatsu-welcia-maruetsu-kasumi-total.html</loc>
-    <lastmod>2026-12-31T03:26:45.407Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.286Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/biccamera-dpay-five-percent-store-online.html</loc>
-    <lastmod>2026-12-31T03:26:45.393Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.271Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-photos-duplicates-not-showing.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/korea-esim-three-nights-72-hours.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-elqr-year-end-maintenance-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/pc-wrap-warranty-battery-return.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-photo-location-remove-share.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/joshin-dpoint-five-times-150-points.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/yahoo-paypay-festival-bonus-order-total.html</loc>
-    <lastmod>2026-12-31T03:26:45.407Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.286Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-sms-code-unknown-senders-filter.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/matsuya-dpay-weekend-20-percent-800.html</loc>
-    <lastmod>2026-12-31T03:26:45.402Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.280Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-credit-payment-priority-100-coupon.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-airdrop-code-not-showing.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/ksdenki-online-paypay-point-up.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-u25-first-payment-cap.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dpay-otoku-tab-tap-lottery.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-asahikasei-20-coupon-total.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-pointcard-double-cash.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dpay-gift-code-lottery-winter-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-storage-full-icloud-photos-optimize.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-push-coupon-200-january-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/ahamo-iphone-esim-quick-transfer-not-showing.html</loc>
-    <lastmod>2026-12-31T03:26:45.392Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.270Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/dpay-otoshidama-message-card-2027.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-gift-first-100-points-december-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-offline-map-walking-apple-google.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-gift-christmas-coupon-timing-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/pampers-rakuten-winter-cashback-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.281Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-5g-connected-no-internet.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.276Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/seven-softbank-super-paypay-coupon.html</loc>
-    <lastmod>2026-12-31T03:26:45.405Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.284Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/teppay-20-percent-december-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.406Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.285Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -446,31 +464,31 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-unknown-calls-voicemail.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/lawson-dpoint-777-winter-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/famipay-20-percent-winter-2026-cap.html</loc>
-    <lastmod>2026-12-31T03:26:45.394Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.272Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-siri-ai-option-not-showing.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-anywhere-coupon-round-six-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -488,7 +506,7 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-manga-paypay-scratch-winter-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.400Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -506,43 +524,43 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/rakuten-pay-winter-three-stores-2026.html</loc>
-    <lastmod>2026-12-31T03:26:45.404Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-airplay-not-working.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/paypay-refund-point-cancel.html</loc>
-    <lastmod>2026-12-31T03:26:45.403Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.282Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/receipt-app-submission-deadlines.html</loc>
-    <lastmod>2026-12-31T03:26:45.405Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.283Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/direx-payment-methods.html</loc>
-    <lastmod>2026-12-31T03:26:45.393Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.271Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/iphone-game-controller-not-working.html</loc>
-    <lastmod>2026-12-31T03:26:45.399Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.277Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/line-premium-block.html</loc>
-    <lastmod>2026-12-31T03:26:45.401Z</lastmod>
+    <lastmod>2027-01-01T02:13:26.279Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -555,12 +573,6 @@
   <url>
     <loc>https://poitaro.com/articles_html/timetree-rewards-acorns.html</loc>
     <lastmod>2026-12-04T14:26:49.151Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://poitaro.com/articles_html/SHEINPayPay.html</loc>
-    <lastmod>2026-09-04T04:02:12.110Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,6 +789,12 @@
   <url>
     <loc>https://poitaro.com/articles_html/moppy2026newlife.html</loc>
     <lastmod>2026-09-04T04:02:12.122Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poitaro.com/articles_html/SHEINPayPay.html</loc>
+    <lastmod>2027-01-01T02:12:21.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1064,7 +1082,7 @@
   </url>
   <url>
     <loc>https://poitaro.com/articles_html/SHEIN.html</loc>
-    <lastmod>2026-09-04T04:02:12.110Z</lastmod>
+    <lastmod>2027-01-01T02:12:21.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
