@@ -6,6 +6,8 @@ on:
     paths:
       - 'articles/**'
       - 'generate-posts.js'
+      - 'scripts/source-dates.js'
+      - 'scripts/generate-sitemap.js'
       - 'scripts/generate-thumbnails.js'
       - 'package.json'
       - 'package-lock.json'

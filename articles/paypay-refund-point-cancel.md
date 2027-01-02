@@ -38,3 +38,5 @@ PayPayで返品したあとに「ポイント付与取消」と出ても、そ�
 PayPayと楽天の両方を使っている方は、[期間限定ポイントの有効期限の確認方法](./limited-points-expiry-paypay-rakuten.html)も参考にしてください。
 
 LINEマンガでコインを買ったのにくじの表示がない場合は、[対象の購入先とスクラッチカードの探し方](./line-manga-paypay-scratch-winter-2026.html)を確認してください。
+
+返金された残高の扱いに迷ったら、[PayPayマネー・マネーライトの送金と出金の違い](./paypay-money-light-send-withdraw-difference.html)も確認してください。

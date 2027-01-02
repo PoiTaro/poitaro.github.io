@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { marked } = require('marked');
+const { sourceDates, articleModified } = require('./scripts/source-dates');
 
 const ROOT = __dirname;
 const ARTICLES_DIR = path.join(ROOT, 'articles');
@@ -166,6 +167,7 @@ function main() {
   const template = fs.readFileSync(TEMPLATE_PATH, 'utf8');
   const previous = fs.existsSync(POSTS_PATH) ? JSON.parse(fs.readFileSync(POSTS_PATH, 'utf8')) : [];
   const previousBySlug = new Map(previous.map(post => [post.slug, post]));
+  const committedDates = sourceDates(ROOT, ['articles']);
   const generated = [];
   const errors = [];
 
@@ -183,9 +185,8 @@ function main() {
         if (!data[required]) throw new Error(`${filename}: ${required} がありません`);
       }
       const rendered = renderMarkdown(body);
-      const stat = fs.statSync(fullPath);
       const datePublished = old?.datePublished || isoPublished(data.date);
-      let dateModified = old?.dateModified || stat.mtime.toISOString();
+      let dateModified = articleModified(datePublished, committedDates.get(`articles/${filename}`));
       if (Object.hasOwn(data, 'dateModified')) {
         const override = data.dateModified;
         const parsed = new Date(override);
